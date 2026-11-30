@@ -1,0 +1,69 @@
+# Sakura Vampire — Lacquer Noir (OldJobobo)
+# Wine-black lacquer, blood-red highlights, blossom-ivory text, rose focus,
+# bruised orchid, tarnished moon-cyan, and restrained candle gold.
+# Canonical Omarchy 4.5+ semantic palette; mirrored in sakura-vampire-base24.yaml.
+mode = "dark"
+
+accent = "#E04B72"
+active_border_color = "#F05C7A"
+cursor = "#F0DDE3"
+
+selection = "#6A2A3B"
+selection_foreground = "#F0DDE3"
+selection_background = "#6A2A3B"
+
+# Readable muted text; dark plum border (#6A2A3B) is reserved for decorative seams.
+muted = "#A8798B"
+border = "#6A2A3B"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgba(D83A66ee) rgba(F05C7Acc) rgba(A9E1DAaa) rgba(F05C7Acc) 35deg"
+hyprland_inactive_border = "#2D111B"
+
+# Wine-black lacquer surface ramp
+background = "#16060C"
+dark_background = "#110509"
+darker_background = "#090206"
+lighter_background = "#2A0D1A"
+
+# Blossom-ivory text ramp
+foreground = "#D7BEC7"
+dark_foreground = "#A8798B"
+light_foreground = "#E6CFD7"
+bright_foreground = "#F0DDE3"
+
+# Lacquer gothic semantic roles (base08-base0F)
+red = "#E33B59"
+orange = "#C88A3D"
+yellow = "#C88A3D"
+green = "#73B8AF"
+cyan = "#5CB8B2"
+blue = "#E04B72"
+magenta = "#BA6492"
+brown = "#64451F"
+
+# Bright ANSI companions (base12-base17)
+bright_red = "#F02A4F"
+bright_yellow = "#E0B15C"
+bright_green = "#9DD6CE"
+bright_cyan = "#A9E1DA"
+bright_blue = "#F05C7A"
+bright_magenta = "#D178A9"
+
+# Explicit ANSI compatibility mirrors (identical to semantic roles above)
+color0 = "#16060C"
+color1 = "#E33B59"
+color2 = "#73B8AF"
+color3 = "#C88A3D"
+color4 = "#E04B72"
+color5 = "#BA6492"
+color6 = "#5CB8B2"
+color7 = "#D7BEC7"
+color8 = "#A8798B"
+color9 = "#F02A4F"
+color10 = "#9DD6CE"
+color11 = "#E0B15C"
+color12 = "#F05C7A"
+color13 = "#D178A9"
+color14 = "#A9E1DA"
+color15 = "#F0DDE3"

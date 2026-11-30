@@ -1,0 +1,536 @@
+/**
+ * @name Sakura Vampire Discord
+ * @author OldJobobo
+ * @version 1.1.0
+ * @description Moonlit lacquer: wine-black architecture, blossom text, rose actions, and cyan navigation.
+ * @source https://github.com/OldJobobo/omarchy-sakura-vampire-theme
+ */
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+/* Palette: colors.toml is canonical. Dark plum is an edge, never muted text. */
+:root {
+    --colors: on;
+    --color00: #16060c;
+    --color01: #e33b59;
+    --color02: #73b8af;
+    --color03: #c88a3d;
+    --color04: #e04b72;
+    --color05: #ba6492;
+    --color06: #5cb8b2;
+    --color07: #d7bec7;
+    --color08: #a8798b;
+    --color09: #f02a4f;
+    --color10: #9dd6ce;
+    --color11: #e0b15c;
+    --color12: #f05c7a;
+    --color13: #d178a9;
+    --color14: #a9e1da;
+    --color15: #f0dde3;
+
+    --sv-bg: #16060c;
+    --sv-void: #090206;
+    --sv-void-deep: #050103;
+    --sv-panel: #200914;
+    --sv-panel-2: #2a0d1a;
+    --sv-panel-3: #351223;
+    --sv-text: #d7bec7;
+    --sv-text-soft: #b99aa7;
+    --sv-text-muted: #a8798b;
+    --sv-text-bright: #f0dde3;
+    --sv-rose: #e04b72;
+    --sv-rose-bright: #f05c7a;
+    --sv-blood: #e33b59;
+    --sv-blood-bright: #f02a4f;
+    --sv-orchid: #ba6492;
+    --sv-orchid-bright: #d178a9;
+    --sv-moon: #73b8af;
+    --sv-moon-2: #5cb8b2;
+    --sv-moon-bright: #a9e1da;
+    --sv-gold: #e0b15c;
+    --sv-amber: #c88a3d;
+    --sv-muted: #6a2a3b;
+
+    /* Surfaces have jobs: rail < conversation < navigation < raised < floating. */
+    --sv-rail: var(--sv-void);
+    --sv-conversation: var(--sv-bg);
+    --sv-navigation: var(--sv-panel);
+    --sv-raised: var(--sv-panel-2);
+    --sv-floating: var(--sv-panel-3);
+    --sv-edge: rgba(168, 121, 139, 0.20);
+    --sv-edge-strong: rgba(168, 121, 139, 0.36);
+    --sv-hover: rgba(240, 92, 122, 0.09);
+    --sv-selected: rgba(115, 184, 175, 0.13);
+    --sv-selected-hover: rgba(115, 184, 175, 0.19);
+    --sv-shadow-floating: 0 12px 32px rgba(5, 1, 3, 0.60);
+    --sv-seam: linear-gradient(90deg, var(--sv-rose-bright), var(--sv-orchid-bright) 56%, var(--sv-moon-bright));
+}
+
+/* Midnight defaults and non-inheriting switches must be declared on body. */
+body {
+    --font: "IBM Plex Sans";
+    --code-font: "JetBrains Mono";
+    font-weight: 400;
+    --gap: 8px;
+    --divider-thickness: 1px;
+    --border-thickness: 1px;
+    --corner-display: none;
+    --animations: off;
+    --list-item-transition: none;
+    --dms-icon-svg-transition: none;
+    --border-hover-transition: none;
+    --unread-bar-transition: none;
+    --top-bar-height: var(--gap);
+    --top-bar-button-position: titlebar;
+    --top-bar-title-position: off;
+    --subtle-top-bar-title: off;
+    --custom-window-controls: on;
+    --window-control-size: 12px;
+    --dms-icon-svg-size: 90%;
+    --dms-icon-color-before: var(--text-4);
+    --dms-icon-color-after: var(--sv-moon-bright);
+    --custom-dms-background: color;
+    --dms-background-color: var(--sv-navigation);
+    --background-image: off;
+    --transparency-tweaks: off;
+    --remove-bg-layer: off;
+    --panel-blur: off;
+    --blur-amount: 0px;
+    --bg-floating: var(--sv-floating);
+    --custom-chatbar: off;
+    --chatbar-height: 48px;
+    --small-user-panel: on;
+    --radius-xs: 2px;
+    --radius-sm: 3px;
+    --radius-md: 4px;
+    --radius-lg: 6px;
+    --radius-xl: 6px;
+    --radius-xxl: 6px;
+    background: var(--sv-void-deep);
+}
+
+/* Midnight handles native layout, presence icons, and Discord token mappings. */
+:root {
+    --text-0: var(--sv-bg);
+    --text-1: var(--sv-text-bright);
+    --text-2: var(--sv-text);
+    --text-3: var(--sv-text-soft);
+    --text-4: var(--sv-text-muted);
+    --text-5: var(--sv-text-muted);
+    --bg-1: var(--sv-floating);
+    --bg-2: var(--sv-raised);
+    --bg-3: var(--sv-navigation);
+    --bg-4: var(--sv-conversation);
+    --hover: var(--sv-hover);
+    --active: var(--sv-selected);
+    --active-2: var(--sv-selected-hover);
+    --message-hover: rgba(215, 190, 199, 0.035);
+
+    /* Rose actions, cyan location/live data, blood urgency, gold focus. */
+    --accent-1: var(--sv-text-bright);
+    --accent-2: var(--sv-rose-bright);
+    --accent-3: var(--sv-rose-bright);
+    --accent-4: var(--sv-rose-bright);
+    --accent-5: var(--sv-rose-bright);
+    --accent-new: var(--sv-blood-bright);
+    --mention: rgba(227, 59, 89, 0.09);
+    --mention-hover: rgba(227, 59, 89, 0.14);
+    --reply: rgba(115, 184, 175, 0.07);
+    --reply-hover: rgba(115, 184, 175, 0.11);
+    --online: var(--sv-moon);
+    --dnd: var(--sv-blood-bright);
+    --idle: var(--sv-gold);
+    --streaming: var(--sv-orchid-bright);
+    --offline: var(--sv-text-muted);
+    --border-light: rgba(240, 221, 227, 0.07);
+    --border: var(--sv-edge);
+    --border-hover: var(--sv-edge-strong);
+    --button-border: transparent;
+
+    --red-1: var(--sv-blood-bright);
+    --red-2: var(--sv-blood);
+    --red-3: #911024;
+    --red-4: #6c0a1a;
+    --red-5: #450610;
+    --green-1: var(--sv-moon-bright);
+    --green-2: var(--sv-moon);
+    --green-3: var(--sv-moon-2);
+    --green-4: #428983;
+    --green-5: #2b5d5a;
+    --blue-1: var(--sv-moon-bright);
+    --blue-2: var(--sv-moon);
+    --blue-3: var(--sv-moon-2);
+    --blue-4: #3f817d;
+    --blue-5: #254d4c;
+    --yellow-1: var(--sv-gold);
+    --yellow-2: var(--sv-amber);
+    --yellow-3: #c88a3d;
+    --yellow-4: #9f672d;
+    --yellow-5: #6f431f;
+    --purple-1: var(--sv-orchid-bright);
+    --purple-2: var(--sv-orchid);
+    --purple-3: #853662;
+    --purple-4: var(--sv-muted);
+    --purple-5: #3d1424;
+}
+
+/* Explicit semantic overrides where clients differ from Midnight's mappings.
+   Theme-class scope prevents Discord's local defaults winning by inheritance. */
+:root,
+body,
+.theme-dark:not(.custom-user-profile-theme),
+.theme-darker:not(.custom-user-profile-theme),
+.theme-midnight:not(.custom-user-profile-theme),
+.visual-refresh {
+    --background-primary: var(--sv-conversation);
+    --background-secondary: var(--sv-navigation);
+    --background-secondary-alt: var(--sv-raised);
+    --background-tertiary: var(--sv-rail);
+    --background-accent: var(--sv-raised);
+    --background-floating: var(--sv-floating);
+    --background-base-low: var(--sv-navigation);
+    --background-base-lower: var(--sv-conversation);
+    --background-base-lowest: var(--sv-rail);
+    --background-surface-high: var(--sv-raised);
+    --background-surface-higher: var(--sv-floating);
+    --background-surface-highest: var(--sv-floating);
+    --bg-base-primary: var(--sv-conversation);
+    --bg-base-secondary: var(--sv-navigation);
+    --bg-base-tertiary: var(--sv-rail);
+    --bg-surface-overlay: var(--sv-floating);
+    --bg-surface-raised: var(--sv-raised);
+    --background-modifier-hover: var(--sv-hover);
+    --background-modifier-active: var(--sv-selected);
+    --background-modifier-selected: var(--sv-selected-hover);
+    --background-modifier-accent: var(--sv-edge);
+    --background-message-hover: var(--message-hover);
+    --background-mentioned: var(--mention);
+    --background-mentioned-hover: var(--mention-hover);
+    --channeltextarea-background: var(--sv-raised);
+    --chat-background: var(--sv-conversation);
+    --chat-background-default: var(--sv-conversation);
+    --home-background: var(--sv-conversation);
+    --modal-background: var(--sv-floating);
+    --modal-footer-background: var(--sv-floating);
+    --input-background: var(--sv-raised);
+    --input-border: var(--sv-edge);
+    --input-border-focus: var(--sv-gold);
+    --input-placeholder-text: var(--sv-text-muted);
+    --text-normal: var(--sv-text);
+    --text-default: var(--sv-text);
+    --text-muted: var(--sv-text-muted);
+    --text-primary: var(--sv-text-bright);
+    --text-secondary: var(--sv-text);
+    --text-tertiary: var(--sv-text-muted);
+    --text-link: var(--sv-moon-bright);
+    --text-positive: var(--sv-moon-bright);
+    --text-warning: var(--sv-gold);
+    --text-danger: var(--sv-blood-bright);
+    --text-brand: var(--sv-rose-bright);
+    --header-primary: var(--sv-text-bright);
+    --header-secondary: var(--sv-text-soft);
+    --channels-default: var(--sv-text-muted);
+    --channels-default-muted: var(--sv-text-muted);
+    --channels-default-unread: var(--sv-text-bright);
+    --channel-icon: var(--sv-text-muted);
+    --channel-text-area-placeholder: var(--sv-text-muted);
+    --interactive-normal: var(--sv-text-soft);
+    --interactive-hover: var(--sv-text-bright);
+    --interactive-active: var(--sv-moon-bright);
+    --interactive-muted: var(--sv-text-muted);
+    --brand-500: var(--sv-rose-bright);
+    --brand-560: var(--sv-rose-bright);
+    --brand-600: var(--sv-rose-bright);
+    --focus-primary: var(--sv-gold);
+    --mention-background: rgba(227, 59, 89, 0.13);
+    --mention-foreground: var(--sv-text-bright);
+    --button-filled-brand-background: var(--sv-rose-bright);
+    --button-filled-brand-background-hover: var(--sv-rose-bright);
+    --button-filled-brand-background-active: var(--sv-rose-bright);
+    --button-filled-brand-text: var(--sv-bg);
+    --button-secondary-background: var(--sv-raised);
+    --button-secondary-background-hover: var(--sv-floating);
+    --button-secondary-text: var(--sv-text-bright);
+    --button-positive-background: var(--sv-moon);
+    --button-positive-background-hover: var(--sv-moon-bright);
+    --button-positive-text: var(--sv-bg);
+    --button-danger-background: #911024;
+    --button-danger-background-hover: #6c0a1a;
+    --button-danger-background-active: #450610;
+    --button-danger-text: var(--sv-text-bright);
+
+    /* Current Discord uses control-* tokens; retain button-* for older clients. */
+    --control-primary-background-default: var(--sv-rose-bright);
+    --control-primary-background-hover: var(--sv-rose-bright);
+    --control-primary-background-active: var(--sv-rose-bright);
+    --control-primary-text-default: var(--sv-bg);
+    --control-primary-text-hover: var(--sv-bg);
+    --control-primary-text-active: var(--sv-bg);
+    --control-primary-icon-default: var(--sv-bg);
+    --control-primary-icon-hover: var(--sv-bg);
+    --control-primary-icon-active: var(--sv-bg);
+    --control-primary-border-default: transparent;
+    --control-primary-border-hover: var(--sv-text-bright);
+    --control-primary-border-active: var(--sv-bg);
+    --control-secondary-background-default: var(--sv-raised);
+    --control-secondary-background-hover: var(--sv-floating);
+    --control-secondary-background-active: var(--sv-navigation);
+    --control-secondary-text-default: var(--sv-text-bright);
+    --control-secondary-text-hover: var(--sv-text-bright);
+    --control-secondary-text-active: var(--sv-text-bright);
+    --control-secondary-icon-default: var(--sv-text-bright);
+    --control-secondary-icon-hover: var(--sv-text-bright);
+    --control-secondary-icon-active: var(--sv-text-bright);
+    --control-connect-background-default: var(--sv-moon);
+    --control-connect-background-hover: var(--sv-moon-bright);
+    --control-connect-background-active: var(--sv-moon);
+    --control-critical-primary-text-default: var(--sv-text-bright);
+    --control-critical-primary-text-hover: var(--sv-text-bright);
+    --control-critical-primary-text-active: var(--sv-text-bright);
+    --control-critical-primary-icon-default: var(--sv-text-bright);
+    --control-critical-primary-icon-hover: var(--sv-text-bright);
+    --control-critical-primary-icon-active: var(--sv-text-bright);
+    --control-critical-primary-background-default: #911024;
+    --control-critical-primary-background-hover: #6c0a1a;
+    --control-critical-primary-background-active: #450610;
+    --control-critical-secondary-background-default: var(--sv-conversation);
+    --control-critical-secondary-background-hover: var(--sv-navigation);
+    --control-critical-secondary-background-active: var(--sv-rail);
+    --control-critical-secondary-text-default: var(--sv-blood-bright);
+    --control-critical-secondary-text-hover: var(--sv-blood-bright);
+    --control-critical-secondary-text-active: var(--sv-blood-bright);
+    --control-critical-secondary-icon-default: var(--sv-blood-bright);
+    --control-critical-secondary-icon-hover: var(--sv-blood-bright);
+    --control-critical-secondary-icon-active: var(--sv-blood-bright);
+    --border-subtle: var(--sv-edge);
+    --card-primary-bg: var(--sv-raised);
+    --card-secondary-bg: var(--sv-navigation);
+    --activity-card-background: var(--sv-raised);
+    --profile-body-background-color: var(--sv-floating);
+    --profile-gradient-primary-color: var(--sv-floating);
+    --profile-gradient-secondary-color: var(--sv-raised);
+    --scrollbar-auto-thumb: rgba(168, 121, 139, 0.42);
+    --scrollbar-auto-track: transparent;
+    --scrollbar-thin-thumb: rgba(168, 121, 139, 0.42);
+    --scrollbar-thin-track: transparent;
+    --spoiler-hidden-background: var(--sv-muted);
+    --spoiler-revealed-background: rgba(106, 42, 59, 0.24);
+}
+
+/* Architecture: only concrete surfaces, never portals or generic scrollers.
+   Do not reshape server icons, avatars, SVGs, or message accessories. */
+:is(.guilds__5e434, .guilds_c48ade, .wrapper_ef3116) {
+    background: var(--sv-rail) !important;
+}
+:is(.sidebarList__5e434, .sidebarList_c48ade, .container__2637a, .privateChannels__35e86) {
+    background: var(--sv-navigation) !important;
+}
+:is(.chatContent_f75fb0, .container__133bf) {
+    background: var(--sv-conversation) !important;
+}
+:is(.membersWrap_c8ffbb, .nowPlayingColumn__133bf) {
+    background: var(--sv-navigation) !important;
+}
+:is(.panels__5e434, .panels_c48ade) {
+    background: var(--sv-raised) !important;
+}
+
+/* Voice stream stability: clear the page itself, not its controls or media. */
+:is(.page__5e434, .base__5e434, .page_c48ade, .base_c48ade):has(
+    :is(.callContainer_cb9592, .callContainer__722ff, [class*="callContainer"])
+) {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+}
+
+/* Navigation: native unread markers remain visible. Selection is not hover. */
+:is(.link__2ea32, .interactive_bf202d):hover {
+    background: var(--sv-hover) !important;
+}
+#channels [class*="modeMuted"] [class*="name__"] {
+    color: var(--sv-text-muted);
+    font-weight: 400;
+}
+#channels [class*="modeUnread"] [class*="name__"] {
+    color: var(--sv-text-bright) !important;
+    font-weight: 600;
+}
+#channels [class*="modeSelected"] .link__2ea32,
+.interactive_bf202d[aria-selected="true"],
+.privateChannels__35e86 [class*="selected"] {
+    background: var(--sv-selected) !important;
+    box-shadow: inset 2px 0 0 var(--sv-moon-bright);
+}
+#channels [class*="modeSelected"] [class*="name__"],
+#channels [class*="modeSelected"] .icon__2ea32 {
+    color: var(--sv-moon-bright) !important;
+}
+#channels [class*="modeSelected"] .link__2ea32:hover,
+.interactive_bf202d[aria-selected="true"]:hover {
+    background: var(--sv-selected-hover) !important;
+}
+
+/* Composer: the single lacquer seam, painted inside existing geometry. */
+.scrollableContainer__74017 {
+    background-color: var(--sv-raised) !important;
+    background-image: var(--sv-seam);
+    background-size: 100% 1px;
+    background-position: left top;
+    background-repeat: no-repeat;
+    border-radius: var(--radius-lg);
+}
+.channelTextArea_f75fb0:focus-within .scrollableContainer__74017 {
+    box-shadow: inset 0 0 0 1px var(--sv-gold);
+}
+:is([class*="replyBar"], [class*="attachedBars"]) {
+    background: var(--sv-raised) !important;
+}
+
+/* Messages are content, not cards. Native pseudo-elements own state rails. */
+.message__5126c:hover {
+    background: var(--message-hover) !important;
+}
+.mentioned__5126c {
+    background: var(--mention) !important;
+}
+.mentioned__5126c:hover {
+    background: var(--mention-hover) !important;
+}
+.mentioned__5126c::before {
+    background-color: var(--sv-blood-bright) !important;
+}
+.replying__5126c {
+    background: var(--reply) !important;
+}
+.replying__5126c:hover {
+    background: var(--reply-hover) !important;
+}
+.replying__5126c::before {
+    background-color: var(--sv-moon) !important;
+}
+/* No username override: Discord's native role colors and emphasis survive. */
+:is([class*="timestamp_"], [class*="edited_"]) {
+    color: var(--sv-text-muted) !important;
+}
+.membersGroup_c8ffbb {
+    color: var(--sv-text-muted) !important;
+}
+[class*="markup"] a {
+    color: var(--sv-moon-bright);
+    text-decoration-color: var(--sv-moon);
+    text-underline-offset: 0.15em;
+}
+[class*="markup"] a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons retain native disabled states. Hover/press change edges, not contrast. */
+.lookFilled__201d5.colorBrand__201d5:not(:disabled):not([aria-disabled="true"]):not([class*="disabled"]) {
+    background: var(--sv-rose-bright);
+    color: var(--sv-bg);
+}
+.lookFilled__201d5.colorBrand__201d5:not(:disabled):not([aria-disabled="true"]):not([class*="disabled"]):hover {
+    box-shadow: inset 0 0 0 1px var(--sv-text-bright);
+}
+.lookFilled__201d5.colorBrand__201d5:not(:disabled):not([aria-disabled="true"]):not([class*="disabled"]):active {
+    box-shadow: inset 0 0 0 2px var(--sv-bg);
+}
+:is([class*="numberBadge"], [class*="mentionBadge"]) {
+    background-color: var(--sv-blood-bright) !important;
+    color: var(--sv-bg) !important;
+}
+
+/* Floating surfaces alone cast shadows; native internals keep their geometry. */
+:is(.menu_c1e9c4, .root__49fc1, .messagesPopoutWrap__45690, .container__8a031) {
+    background: var(--sv-floating) !important;
+    border-color: var(--sv-edge-strong);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--sv-shadow-floating);
+}
+:is(.tooltip__382e7, [role="tooltip"]) {
+    background-color: var(--sv-floating);
+    color: var(--sv-text-bright);
+    box-shadow: var(--sv-shadow-floating);
+}
+.container__8a031 :is(.header__8a031, .section__8a031, .container_b7f4b4,
+    .scroller_b7f4b4, .reactorsContainer_b7f4b4, .reactors_b7f4b4, .content_d125d2) {
+    background: var(--sv-floating) !important;
+}
+.container__8a031 .reactionSelected_b7f4b4 {
+    background: var(--sv-selected) !important;
+    color: var(--sv-moon-bright);
+}
+
+/* Reactions: keep the native 1px pill border for virtualized-row measurements. */
+:is([class^="reaction_"], [class*=" reaction_"]) {
+    background: rgba(215, 190, 199, 0.04) !important;
+    border: 1px solid transparent !important;
+    box-shadow: none;
+}
+:is([class^="reaction_"], [class*=" reaction_"]):hover {
+    background: var(--sv-hover) !important;
+}
+:is(
+    [class*="reactionInner"] > *,
+    [class*="reactionCount"],
+    [class*="reactionCount"] > *
+) {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none;
+}
+:is([class^="reaction_"], [class*=" reaction_"]):is(
+    [class*="reactionMe"], [aria-pressed="true"], [class*="selected"]
+) {
+    background: var(--sv-selected) !important;
+    border-color: var(--sv-moon) !important;
+}
+
+/* Keyboard focus is distinct from selection. Never erase accessory outlines. */
+:is(button, a, [role="button"], [role="tab"], [tabindex]):focus-visible {
+    outline: 2px solid var(--sv-gold) !important;
+    outline-offset: 2px;
+}
+
+/* Code blocks: inner code owns the surface; inline rules exclude fenced code. */
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) [class*="markup"] pre {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) [class*="markup"] pre code {
+    background: var(--sv-void) !important;
+    border: 1px solid var(--sv-edge) !important;
+    border-radius: var(--radius-md);
+}
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) :is(pre, code) {
+    font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+    font-variant-ligatures: none;
+}
+.theme-dark :is(code, .inlineCode):not(pre *),
+.theme-darker :is(code, .inlineCode):not(pre *),
+.theme-midnight :is(code, .inlineCode):not(pre *),
+.visual-refresh :is(code, .inlineCode):not(pre *) {
+    background: var(--sv-raised) !important;
+    border: 1px solid var(--sv-edge) !important;
+    border-radius: var(--radius-sm);
+    color: var(--sv-text-bright);
+    padding: 0.12em 0.35em !important;
+}
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) :is(.hljs-comment, .hljs-quote) {
+    color: var(--sv-text-muted) !important;
+}
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) :is(.hljs-keyword, .hljs-selector-tag, .hljs-literal) {
+    color: var(--sv-rose-bright);
+}
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) :is(.hljs-string, .hljs-doctag) {
+    color: var(--sv-moon-bright);
+}
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) :is(.hljs-number, .hljs-attr, .hljs-attribute) {
+    color: var(--sv-gold);
+}
+:is(.theme-dark, .theme-darker, .theme-midnight, .visual-refresh) :is(.hljs-title, .hljs-section, .hljs-name) {
+    color: var(--sv-orchid-bright);
+}

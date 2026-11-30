@@ -1,0 +1,161 @@
+# Omarchy shell surfaces and structural tokens for Sakura Vampire.
+
+[bar]
+background       = "#090206"
+background-alpha = 0.88
+text             = "#F0DDE3"
+active           = "#F02A4F"
+scale-with-font  = true
+size-horizontal  = 36
+size-vertical    = 36
+
+[hyprland]
+active-border            = "rgba(D83A66ee) rgba(F05C7Acc) rgba(A9E1DAaa) rgba(F05C7Acc) 35deg"
+active-border-foreground = "rgb(F05C7A) rgb(A9E1DA) 35deg"
+
+[controls]
+normal-color        = "#D178A9"
+normal-fill-alpha   = 0.055
+normal-border       = "#A8487B"
+normal-border-width = 0
+normal-border-alpha = 0.0
+
+hover-cursor-color        = "#F05C7A"
+hover-cursor-fill-alpha   = 0.14
+hover-cursor-border       = "#F05C7A"
+hover-cursor-border-width = 0
+hover-cursor-border-alpha = 0.0
+
+focus-color        = "#E0B15C"
+focus-fill-alpha   = 0.16
+focus-border       = "hyprland.active-border-foreground"
+focus-border-width = 1
+focus-border-alpha = 0.74
+
+selected-color        = "#A9E1DA"
+selected-fill-alpha   = 0.22
+selected-border       = "#A9E1DA"
+selected-border-width = 1
+selected-border-alpha = 0.62
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.36
+
+[spacing]
+scale = 1.18
+scale-with-font = true
+control-gap = 11
+control-padding-x = 14
+control-padding-y = 9
+input-padding-y = 9
+control-height = 34
+popup-row-height = 36
+row-gap = 12
+row-padding-x = 18
+label-gap = 6
+panel-gap = 20
+panel-padding = 26
+popup-padding = 22
+
+[font]
+base-size = 13
+caption = 11
+body-small = 12
+body = 13
+subtitle = 15
+title = 16
+heading = 20
+display = 30
+display-large = 36
+icon-small = 13
+icon = 16
+icon-large = 22
+
+[popups]
+background       = "#2A0D1A"
+background-alpha = 0.94
+text             = "#F0DDE3"
+border           = "hyprland.active-border"
+border-alpha     = 0.95
+border-width     = 2
+
+[tooltip]
+background       = "#2A0D1A"
+background-alpha = 0.97
+text             = "#F0DDE3"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.76
+
+[notifications]
+background       = "#2A0D1A"
+background-alpha = 0.95
+text             = "#F0DDE3"
+border           = "hyprland.active-border"
+border-alpha     = 0.82
+countdown        = "#A9E1DA"
+
+[launcher]
+background                = "#2A0D1A"
+background-alpha          = 0.94
+text                      = "#D178A9"
+border                    = "hyprland.active-border"
+border-alpha              = 0.82
+border-width              = 2
+scrim                     = "#090206"
+scrim-alpha               = 0.62
+selected-background       = "#F05C7A"
+selected-background-alpha = 0.14
+selected-text             = "#F0DDE3"
+selected-border           = "#A9E1DA"
+selected-border-alpha     = 0.82
+selected-border-width     = 1
+
+[menu]
+background                = "#2A0D1A"
+background-alpha          = 0.95
+text                      = "#D178A9"
+border                    = "hyprland.active-border"
+border-alpha              = 0.82
+border-width              = 2
+scrim                     = "#090206"
+scrim-alpha               = 0.58
+selected-background       = "#F05C7A"
+selected-background-alpha = 0.14
+selected-text             = "#F0DDE3"
+selected-border           = "#A9E1DA"
+selected-border-alpha     = 0.82
+selected-border-width     = 1
+
+[polkit]
+background       = "#2A0D1A"
+background-alpha = 0.97
+text             = "#F0DDE3"
+text-error       = "#F02A4F"
+border           = "hyprland.active-border"
+border-error     = "#F02A4F"
+border-alpha     = 0.92
+scrim            = "#090206"
+scrim-alpha      = 0.66
+accent           = "#A9E1DA"
+
+[lock]
+background       = "#2A0D1A"
+background-alpha = 0.84
+text             = "#F0DDE3"
+placeholder      = "#D178A9"
+text-error       = "#F02A4F"
+border           = "#A8487B"
+border-active    = "hyprland.active-border"
+border-error     = "#F02A4F"
+border-alpha     = 0.90
+selection        = "#A9E1DA"
+selection-alpha  = 0.42
+
+[image-picker]
+scrim                   = "#090206"
+scrim-alpha             = 0.68
+text                    = "#F0DDE3"
+selected-border         = "#A9E1DA"
+selected-border-alpha   = 1.0
+unselected-border       = "#A8487B"
+unselected-border-alpha = 0.34

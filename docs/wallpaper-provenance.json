@@ -1,0 +1,2334 @@
+{
+  "schema_version": 1,
+  "researched_on": "2026-10-07",
+  "scope": "Seven distributed wallpapers; provenance retained for all 16 recorded images. Nine alternatives are archived locally and are not shipped.",
+  "method": "Original filenames, current EXIF, pre-optimization Git metadata, public Wallhaven API, source portfolio pages and visual comparisons.",
+  "credit_policy": "Uploader is not an artist credit. Unknown credits remain null. Descriptive titles in filenames are local labels, not artist-supplied titles.",
+  "wallpapers": [
+    {
+      "filename": "01-rain-on-glass.jpg",
+      "original_filename": "a_city_in_the_rain_LE_upscale_balanced.jpg",
+      "historical_filenames": [
+        "a_city_in_the_rain_LE_upscale_balanced.jpg"
+      ],
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "sha256": "1fc88423d9d0166f5e760ed7ed65e3b5d1303724822247ad7573092d82100bb2",
+      "bytes": 3230770,
+      "creator": null,
+      "source_status": "unresolved",
+      "source_urls": [],
+      "metadata": {
+        "exif": {
+          "ResolutionUnit": "2",
+          "Orientation": "1",
+          "YCbCrPositioning": "1",
+          "XResolution": "300.0",
+          "YResolution": "300.0",
+          "ExifIFD": {
+            "ExifVersion": "b'0210'",
+            "ComponentsConfiguration": "b'\\x01\\x02\\x03\\x00'",
+            "FlashPixVersion": "b'0100'",
+            "ColorSpace": "65535",
+            "ExifImageWidth": "6144",
+            "ExifImageHeight": "3456"
+          }
+        },
+        "xmp": null,
+        "icc_profile_sha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796"
+      },
+      "notes": [
+        "Filename suggests an upscale; original creator and pre-upscale source remain unknown."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/a_city_in_the_rain_LE_upscale_balanced.jpg",
+        "sha256": "dd931806d52e0b9cc4ce7aedf2a596e6f542757b23c52d7efd6c0cbbceaa5efd",
+        "metadata": {
+          "exif": {
+            "ResolutionUnit": "2",
+            "Orientation": "1",
+            "YCbCrPositioning": "1",
+            "XResolution": "300.0",
+            "YResolution": "300.0",
+            "ExifIFD": {
+              "ExifVersion": "b'0210'",
+              "ComponentsConfiguration": "b'\\x01\\x02\\x03\\x00'",
+              "FlashPixVersion": "b'0100'",
+              "ColorSpace": "65535",
+              "ExifImageWidth": "6144",
+              "ExifImageHeight": "3456"
+            }
+          },
+          "xmp": null,
+          "icc_profile_sha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796"
+        }
+      },
+      "wallhaven": null,
+      "distribution_status": "included",
+      "path": "backgrounds/01-rain-on-glass.jpg"
+    },
+    {
+      "filename": "02-night-skyline.jpg",
+      "original_filename": "a_city_skyline_at_night.jpg",
+      "historical_filenames": [
+        "a_city_skyline_at_night.jpg"
+      ],
+      "dimensions": [
+        5579,
+        2956
+      ],
+      "sha256": "879d6dc892b56b86b002239b5c3d6ce4d34ad8dc41b3be0fe29927b9f006c567",
+      "bytes": 1091106,
+      "creator": null,
+      "source_status": "unresolved",
+      "source_urls": [],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "Suspected Unsplash origin is unconfirmed.",
+        "Unsplash candidate 5q_hBB6wlvI by Greg Bollella was visually checked and rejected."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/a_city_skyline_at_night.jpg",
+        "sha256": "7fd9bff8ad96e03862b90762d38fd715cf49a0bd5113de4f5bfe76c870d5e660",
+        "metadata": {
+          "exif": {},
+          "xmp": null,
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": null,
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/02-night-skyline.jpg"
+    },
+    {
+      "filename": "02-candlelit-canal.jpg",
+      "original_filename": "a_narrow_canal_with_boats_and_buildings_at_night.jpg",
+      "historical_filenames": [
+        "a_narrow_canal_with_boats_and_buildings_at_night.jpg",
+        "03-candlelit-canal.jpg"
+      ],
+      "dimensions": [
+        3199,
+        2133
+      ],
+      "sha256": "12427e1f633e2b50aab87cd033e67d9ea1bc7adef3cb9f0e7527869f43585fdb",
+      "bytes": 691968,
+      "creator": null,
+      "source_status": "unresolved",
+      "source_urls": [],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "Suspected Unsplash origin is unconfirmed; title-search results are not evidence of a matching image."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/a_narrow_canal_with_boats_and_buildings_at_night.jpg",
+        "sha256": "07f921c82fea5ac8a77372577d312a8390ac3aadb2b86b621bc722201688aad7",
+        "metadata": {
+          "exif": {},
+          "xmp": null,
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": null,
+      "distribution_status": "included",
+      "path": "backgrounds/02-candlelit-canal.jpg"
+    },
+    {
+      "filename": "04-midnight-backstreet.jpg",
+      "original_filename": "a_road_with_traffic_barriers_on_the_side_of_the_road.jpg",
+      "historical_filenames": [
+        "a_road_with_traffic_barriers_on_the_side_of_the_road.jpg"
+      ],
+      "dimensions": [
+        6000,
+        3376
+      ],
+      "sha256": "77e3498a7093e9f9b2ca3807ae16b542071dbf728427056140fed69c68d468dc",
+      "bytes": 2510289,
+      "creator": null,
+      "source_status": "unresolved",
+      "source_urls": [],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "Suspected Unsplash origin is unconfirmed."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/a_road_with_traffic_barriers_on_the_side_of_the_road.jpg",
+        "sha256": "da62385e6f2e0807979d5dede8076ab3e7700c710475c9c6cdf1e0479d1ff51c",
+        "metadata": {
+          "exif": {},
+          "xmp": null,
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": null,
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/04-midnight-backstreet.jpg"
+    },
+    {
+      "filename": "05-vampire-city-panel.jpg",
+      "original_filename": "sakura-vampire-01.jpg",
+      "historical_filenames": [
+        "sakura-vampire-01.jpg",
+        "sakura-vampire-01.png"
+      ],
+      "dimensions": [
+        8192,
+        4608
+      ],
+      "sha256": "3d339ca45cb2df7461f859c083159903161a472979e3b170e80663b04487e321",
+      "bytes": 1276232,
+      "creator": null,
+      "source_status": "unresolved",
+      "source_urls": [],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "Composite creator and component image sources remain unknown."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/sakura-vampire-01.png",
+        "sha256": "f7ff956dd877856de48c9c352239a2c6ca2baf33abee1d00dbba358e068ba4b5",
+        "metadata": {
+          "exif": {},
+          "xmp": null,
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": null,
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/05-vampire-city-panel.jpg"
+    },
+    {
+      "filename": "06-vampire-city-overlay.jpg",
+      "original_filename": "sakura-vampire-2.jpg",
+      "historical_filenames": [
+        "sakura-vampire-2.jpg"
+      ],
+      "dimensions": [
+        5579,
+        2956
+      ],
+      "sha256": "1152b2340449431887e2c3581ccf4516b50c696a7b4ef7e4da136def50e6ef30",
+      "bytes": 1297812,
+      "creator": null,
+      "source_status": "unresolved",
+      "source_urls": [],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "Composite creator and vampire portrait source remain unknown.",
+        "City background visually matches a_city_skyline_at_night.jpg; this is a visual relationship, not documented authorship."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/sakura-vampire-2.jpg",
+        "sha256": "66d82ee4205f22d297c8d93bfdc3e95b91846e79770023757b06bf3052a51cd2",
+        "metadata": {
+          "exif": {},
+          "xmp": null,
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": null,
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/06-vampire-city-overlay.jpg"
+    },
+    {
+      "filename": "03-lantern-bridge.jpg",
+      "original_filename": "wallhaven-3qq88d.jpg",
+      "historical_filenames": [
+        "wallhaven-3qq88d.jpg",
+        "07-lantern-bridge.jpg"
+      ],
+      "dimensions": [
+        5120,
+        3783
+      ],
+      "sha256": "bc090eb81e453550ad86f0bcf6e4c8d24ed185f61db72a1ca99f835a827de37b",
+      "bytes": 1620782,
+      "creator": null,
+      "source_status": "Wallhaven source identified; original creator unresolved",
+      "source_urls": [
+        "https://wallhaven.cc/w/3qq88d"
+      ],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "Night fog view across a lantern-lit bridge toward Grand Hotel in Stockholm; photographer and original publication remain unresolved."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-3qq88d.jpg",
+        "sha256": "bc090eb81e453550ad86f0bcf6e4c8d24ed185f61db72a1ca99f835a827de37b",
+        "metadata": {
+          "exif": {},
+          "xmp": null,
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": {
+        "id": "3qq88d",
+        "page_url": "https://wallhaven.cc/w/3qq88d",
+        "api_url": "https://wallhaven.cc/api/v1/w/3qq88d",
+        "uploader": "mxdp1",
+        "reported_source": null,
+        "resolution": "5120x3783",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2025-12-04 16:13:16",
+        "image_url": "https://w.wallhaven.cc/full/3q/wallhaven-3qq88d.jpg",
+        "tags": [
+          {
+            "id": 17,
+            "name": "city",
+            "alias": "anime city, beautiful city, cidades, citi, cities",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-02-02 12:45:59"
+          },
+          {
+            "id": 33462,
+            "name": "city lights",
+            "alias": "citylights, Earth’s city lights, The city is filled with lights",
+            "category_id": 46,
+            "category": "Other",
+            "purity": "sfw",
+            "created_at": "2015-08-21 11:13:21"
+          },
+          {
+            "id": 8871,
+            "name": "street light",
+            "alias": "lamppost, lamp posts, lamps, lights, street lamp, streetlamp, street lamps, streetlamps, streetlight, street lights, streetlights",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2014-09-29 01:13:16"
+          },
+          {
+            "id": 1282,
+            "name": "bridge",
+            "alias": "bridges",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-04-06 12:39:20"
+          },
+          {
+            "id": 14757,
+            "name": "haze",
+            "alias": "",
+            "category_id": 35,
+            "category": "Clothing",
+            "purity": "sfw",
+            "created_at": "2014-11-10 16:05:13"
+          },
+          {
+            "id": 338,
+            "name": "night",
+            "alias": "night time, nighttime, nighty",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-02-11 19:27:38"
+          },
+          {
+            "id": 714,
+            "name": "hotel",
+            "alias": "hotels",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-03-05 02:13:34"
+          },
+          {
+            "id": 31540,
+            "name": "low light",
+            "alias": "dimlights, dim lights, Lowlight",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2015-07-18 06:08:19"
+          },
+          {
+            "id": 20275,
+            "name": "lamp",
+            "alias": "lamps",
+            "category_id": 2,
+            "category": "Art & Design",
+            "purity": "sfw",
+            "created_at": "2015-01-03 01:55:23"
+          },
+          {
+            "id": 2729,
+            "name": "sky",
+            "alias": "anime sky, skies, skyscapes, The Sky",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-06-20 16:20:38"
+          },
+          {
+            "id": 1362,
+            "name": "building",
+            "alias": "Buildings, buildings, buliding",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-04-11 15:47:58"
+          },
+          {
+            "id": 989,
+            "name": "architecture",
+            "alias": "city composition, urban landscape",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-03-27 08:58:19"
+          }
+        ]
+      },
+      "distribution_status": "included",
+      "path": "backgrounds/03-lantern-bridge.jpg"
+    },
+    {
+      "filename": "04-neon-street-corner.jpg",
+      "original_filename": "wallhaven-5gjlp9.jpg",
+      "historical_filenames": [
+        "wallhaven-5gjlp9.jpg",
+        "08-neon-street-corner.jpg"
+      ],
+      "dimensions": [
+        5824,
+        3264
+      ],
+      "sha256": "4ca1f8dbf68cfdc8ba2b3d3c2296dc81c0a9a43857b6794e9d632879ca1987e5",
+      "bytes": 4573825,
+      "creator": {
+        "name": "onkelj",
+        "role": "embedded creator credit",
+        "confidence": "embedded metadata",
+        "evidence": "EXIF Artist and original XMP dc:creator; identity not independently verified"
+      },
+      "source_status": "embedded metadata",
+      "source_urls": [
+        "https://wallhaven.cc/w/5gjlp9"
+      ],
+      "metadata": {
+        "exif": {
+          "ResolutionUnit": "2",
+          "ImageDescription": "streetview photo of a cafe in neon tokyo on a rainy, misty night, moody, cinematic, taken with sony a7siii --ar 16:9 --v 6 Job ID: bf0cd8e7-81b4-4a4b-8a57-a74b219755b5",
+          "YResolution": "72.0",
+          "Software": "Topaz Photo AI 2.3.0 (Macintosh)",
+          "Orientation": "1",
+          "YCbCrPositioning": "1",
+          "XResolution": "72.0",
+          "Artist": "onkelj",
+          "ExifIFD": {
+            "ExifVersion": "b'0231'",
+            "ColorSpace": "65535"
+          }
+        },
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "ImageDescription contains Midjourney-style --ar 16:9 --v 6 parameters and Job ID bf0cd8e7-81b4-4a4b-8a57-a74b219755b5; this supports an AI-generation origin rather than a literal Sony camera attribution.",
+        "Software tag records Topaz Photo AI 2.3.0 (Macintosh)."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-5gjlp9.jpg",
+        "sha256": "1d38e01864cafa2d6b0235d20872ee1ac3ed1464a47705ea73f34ed79d136cd9",
+        "metadata": {
+          "exif": {
+            "ResolutionUnit": "2",
+            "ImageDescription": "streetview photo of a cafe in neon tokyo on a rainy, misty night, moody, cinematic, taken with sony a7siii --ar 16:9 --v 6 Job ID: bf0cd8e7-81b4-4a4b-8a57-a74b219755b5",
+            "YResolution": "72.0",
+            "Software": "Topaz Photo AI 2.3.0 (Macintosh)",
+            "Orientation": "1",
+            "YCbCrPositioning": "1",
+            "XResolution": "72.0",
+            "Artist": "onkelj",
+            "ExifIFD": {
+              "ExifVersion": "b'0231'",
+              "ColorSpace": "65535"
+            }
+          },
+          "xmp": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        \"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\" dc:format=\"image/jpeg\" xmp:CreatorTool=\"Topaz Photo AI 2.3.0 (Macintosh)\" xmp:Rating=\"5\" xmp:MetadataDate=\"2024-01-23T14:29:43+01:00\" xmpMM:DocumentID=\"EFEDB703FDBBBA594CB0F59C8F74A9F5\" xmpMM:OriginalDocumentID=\"EFEDB703FDBBBA594CB0F59C8F74A9F5\" xmpMM:InstanceID=\"xmp.iid:06fc0eeb-21a6-4a2b-9284-1a79ed054648\"> <dc:description> <rdf:Alt> <rdf:li xml:lang=\"x-default\">streetview photo of a cafe in neon tokyo on a rainy, misty night, moody, cinematic, taken with sony a7siii --ar 16:9 --v 6 Job ID: bf0cd8e7-81b4-4a4b-8a57-a74b219755b5</rdf:li> </rdf:Alt> </dc:description> <dc:creator> <rdf:Seq> <rdf:li>onkelj</rdf:li> </rdf:Seq> </dc:creator> <xmpMM:History> <rdf:Seq> <rdf:li stEvt:softwareAgent=\"Topaz Photo AI 2.3.0 (Macintosh)\"/> <rdf:li stEvt:action=\"saved\" stEvt:instanceID=\"xmp.iid:de33a8ac-c830-482a-a418-4a7af58f2134\" stEvt:when=\"2024-01-23T14:29:43+01:00\" stEvt:softwareAgent=\"Adobe Photoshop Camera Raw 16.1\" stEvt:changed=\"/metadata\"/> <rdf:li stEvt:action=\"saved\" stEvt:instanceID=\"xmp.iid:06fc0eeb-21a6-4a2b-9284-1a79ed054648\" stEvt:when=\"2024-01-23T14:29:43+01:00\" stEvt:softwareAgent=\"Adobe Photoshop Camera Raw 16.1 (Macintosh)\" stEvt:changed=\"/metadata\"/> </rdf:Seq> </xmpMM:History> </rdf:Description> </rdf:RDF> </x:xmpmeta>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 <?xpacket end=\"w\"?>",
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": {
+        "id": "5gjlp9",
+        "page_url": "https://wallhaven.cc/w/5gjlp9",
+        "api_url": "https://wallhaven.cc/api/v1/w/5gjlp9",
+        "uploader": "Alx",
+        "reported_source": null,
+        "resolution": "5824x3264",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2024-01-23 13:51:33",
+        "image_url": "https://w.wallhaven.cc/full/5g/wallhaven-5gjlp9.jpg",
+        "tags": [
+          {
+            "id": 24563,
+            "name": "illustration",
+            "alias": "illistrated, illustrations",
+            "category_id": 2,
+            "category": "Art & Design",
+            "purity": "sfw",
+            "created_at": "2015-03-03 13:04:46"
+          },
+          {
+            "id": 338,
+            "name": "night",
+            "alias": "night time, nighttime, nighty",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-02-11 19:27:38"
+          },
+          {
+            "id": 7,
+            "name": "Japan",
+            "alias": "Nihon, Nippon, 日本",
+            "category_id": 44,
+            "category": "Countries",
+            "purity": "sfw",
+            "created_at": "2014-02-02 12:13:22"
+          },
+          {
+            "id": 774,
+            "name": "street",
+            "alias": "alley, alleys, street photography, streets",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-03-12 07:54:17"
+          },
+          {
+            "id": 336,
+            "name": "rain",
+            "alias": "raining, rainy, rainy day",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-02-11 19:25:31"
+          },
+          {
+            "id": 5705,
+            "name": "restaurant",
+            "alias": "restaurants",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-09-15 18:27:52"
+          },
+          {
+            "id": 713,
+            "name": "neon",
+            "alias": "neon glow, neon light, neon lights",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2014-03-05 02:13:24"
+          },
+          {
+            "id": 4347,
+            "name": "signs",
+            "alias": "sign",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-09-10 14:25:11"
+          },
+          {
+            "id": 40085,
+            "name": "seat",
+            "alias": "",
+            "category_id": 54,
+            "category": "Cars & Motorcycles",
+            "purity": "sfw",
+            "created_at": "2016-01-10 22:52:35"
+          },
+          {
+            "id": 59536,
+            "name": "wet street",
+            "alias": "",
+            "category_id": 46,
+            "category": "Other",
+            "purity": "sfw",
+            "created_at": "2017-04-10 16:51:59"
+          },
+          {
+            "id": 119,
+            "name": "depth of field",
+            "alias": "deep of field, dof, focus, focus blur, shallow depth of field, unfocused, unfocussed",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2014-02-05 00:16:15"
+          },
+          {
+            "id": 1362,
+            "name": "building",
+            "alias": "Buildings, buildings, buliding",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-04-11 15:47:58"
+          },
+          {
+            "id": 8871,
+            "name": "street light",
+            "alias": "lamppost, lamp posts, lamps, lights, street lamp, streetlamp, street lamps, streetlamps, streetlight, street lights, streetlights",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2014-09-29 01:13:16"
+          },
+          {
+            "id": 1722,
+            "name": "plants",
+            "alias": "flora, plant, scrub, vegetation",
+            "category_id": 42,
+            "category": "Plants",
+            "purity": "sfw",
+            "created_at": "2014-04-28 12:36:54"
+          },
+          {
+            "id": 4202,
+            "name": "lantern",
+            "alias": "Lanterns, lanterns",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-09-09 23:56:18"
+          },
+          {
+            "id": 1112,
+            "name": "wet",
+            "alias": "moist",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-03-28 17:29:49"
+          },
+          {
+            "id": 10685,
+            "name": "light bulb",
+            "alias": "lightbulb, light bulbs, lightbulbs",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2014-10-06 06:27:32"
+          },
+          {
+            "id": 638,
+            "name": "reflection",
+            "alias": "mirror image, mirror water, reflections, Reflections in water, reflektion, relfection, relfections",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2014-02-25 23:58:30"
+          },
+          {
+            "id": 2563,
+            "name": "kanji",
+            "alias": "Chinese character, Chinese characters, chinese characters, Chinese language, hanzi, japanese alphabet, japanese characters, Japanese text",
+            "category_id": 9,
+            "category": "Knowledge",
+            "purity": "sfw",
+            "created_at": "2014-06-12 19:59:40"
+          },
+          {
+            "id": 176083,
+            "name": "chalkboard sign",
+            "alias": "",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2026-02-21 11:53:31"
+          }
+        ]
+      },
+      "distribution_status": "included",
+      "path": "backgrounds/04-neon-street-corner.jpg"
+    },
+    {
+      "filename": "05-naisra-queen.jpg",
+      "original_filename": "wallhaven-6lw2ll.jpg",
+      "historical_filenames": [
+        "wallhaven-6lw2ll.jpg",
+        "09-naisra-queen.jpg"
+      ],
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "31e2ed4b2d7f7f613368811aa8d8df6ffe6c1062a4bf89dba7e272081682bc3a",
+      "bytes": 980762,
+      "creator": {
+        "name": "Leandre TEKO",
+        "role": "original artist",
+        "confidence": "primary-source visual match",
+        "title": "REALMS: Naisra The aparted Queen",
+        "source_url": "https://djasko.artstation.com/projects/GvxDmQ",
+        "evidence": "Wallhaven source and artist tag; artist portfolio describes painting the splashart; source image visually matched"
+      },
+      "source_status": "primary-source visual match",
+      "source_urls": [
+        "https://wallhaven.cc/w/6lw2ll",
+        "https://www.artstation.com/artwork/GvxDmQ",
+        "https://djasko.artstation.com/projects/GvxDmQ"
+      ],
+      "metadata": {
+        "exif": {
+          "ImageWidth": "3840",
+          "ImageLength": "2384",
+          "BitsPerSample": "(8, 8, 8)",
+          "PhotometricInterpretation": "2",
+          "ResolutionUnit": "2",
+          "Software": "Adobe Photoshop 26.10 (Windows)",
+          "Orientation": "1",
+          "DateTime": "2026:05:15 16:19:17",
+          "SamplesPerPixel": "3",
+          "XResolution": "72.0",
+          "YResolution": "72.0",
+          "ExifIFD": {
+            "ExifVersion": "b'0231'",
+            "ColorSpace": "65535",
+            "ExifImageWidth": "3840",
+            "ExifImageHeight": "2160"
+          }
+        },
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [],
+      "git_original": null,
+      "wallhaven": {
+        "id": "6lw2ll",
+        "page_url": "https://wallhaven.cc/w/6lw2ll",
+        "api_url": "https://wallhaven.cc/api/v1/w/6lw2ll",
+        "uploader": "gorzius",
+        "reported_source": "https://www.artstation.com/artwork/GvxDmQ",
+        "resolution": "3840x2160",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2026-05-15 15:28:11",
+        "image_url": "https://w.wallhaven.cc/full/6l/wallhaven-6lw2ll.jpg",
+        "tags": [
+          {
+            "id": 2089,
+            "name": "smoke",
+            "alias": "smokey, smoky",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-05-12 04:38:11"
+          },
+          {
+            "id": 154095,
+            "name": "female character",
+            "alias": "",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2024-04-24 09:51:37"
+          },
+          {
+            "id": 11138,
+            "name": "looking at viewer",
+            "alias": "looking at the viewer, looking at the wiewer",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-10-09 09:20:14"
+          },
+          {
+            "id": 1023,
+            "name": "lipstick",
+            "alias": "lip stick",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-03-27 09:44:56"
+          },
+          {
+            "id": 158871,
+            "name": "face tattoo",
+            "alias": "",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2024-09-21 19:41:42"
+          },
+          {
+            "id": 12540,
+            "name": "red lipstick",
+            "alias": "",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-10-20 02:13:13"
+          },
+          {
+            "id": 936,
+            "name": "red eyes",
+            "alias": "red eye, red eyed",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-03-25 20:51:38"
+          },
+          {
+            "id": 66760,
+            "name": "closed mouth",
+            "alias": "mouth closed",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2017-09-26 17:18:37"
+          },
+          {
+            "id": 479,
+            "name": "digital art",
+            "alias": "Cgi, digital, Digital 2D, digital artwork, digital compositions, graphic, graphics, Motion Design",
+            "category_id": 25,
+            "category": "Digital",
+            "purity": "sfw",
+            "created_at": "2014-02-17 08:14:11"
+          },
+          {
+            "id": 178578,
+            "name": "Leandre TEKO",
+            "alias": "djasko, Djasko_Lote",
+            "category_id": 47,
+            "category": "Artists",
+            "purity": "sfw",
+            "created_at": "2026-05-16 08:33:58"
+          },
+          {
+            "id": 547,
+            "name": "cleavage",
+            "alias": "boobs, downblouse",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sketchy",
+            "created_at": "2014-02-21 08:24:23"
+          },
+          {
+            "id": 853,
+            "name": "fantasy art",
+            "alias": "fantasy, fantasy artwork, War Fantasy Art",
+            "category_id": 2,
+            "category": "Art & Design",
+            "purity": "sfw",
+            "created_at": "2014-03-24 02:47:35"
+          },
+          {
+            "id": 45821,
+            "name": "fantasy girl",
+            "alias": "fantasy girls, fantasy woman, fantasy women",
+            "category_id": 49,
+            "category": "Fictional Characters",
+            "purity": "sfw",
+            "created_at": "2016-05-08 20:32:43"
+          },
+          {
+            "id": 32655,
+            "name": "red clothing",
+            "alias": "red clothes",
+            "category_id": 35,
+            "category": "Clothing",
+            "purity": "sfw",
+            "created_at": "2015-08-08 17:24:00"
+          },
+          {
+            "id": 14965,
+            "name": "juicy lips",
+            "alias": "big lips, swollen lips, thick lips",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-11-12 15:50:29"
+          },
+          {
+            "id": 106589,
+            "name": "thick eyebrows",
+            "alias": "",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2020-10-04 04:53:13"
+          },
+          {
+            "id": 222,
+            "name": "women",
+            "alias": "AI Ladies, Babes, Beautifull Girl, chica, cute girl, fantasy woman, fata, female, girl, girl's, girls, group of women, healthy women, hot girls, ladies, lady, mujer, Sexy Woman, teen babe, weather girls, womam, woman, Woomen, young girl",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-02-11 03:40:00"
+          },
+          {
+            "id": 31459,
+            "name": "women indoors",
+            "alias": "",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2015-07-15 23:27:49"
+          }
+        ]
+      },
+      "distribution_status": "included",
+      "path": "backgrounds/05-naisra-queen.jpg"
+    },
+    {
+      "filename": "10-deserted-night-road.jpg",
+      "original_filename": "wallhaven-gw5qq7.jpg",
+      "historical_filenames": [
+        "wallhaven-gw5qq7.jpg"
+      ],
+      "dimensions": [
+        6000,
+        4000
+      ],
+      "sha256": "1b7958453f52a340dfabb2d39c97c4bed0956d1829f2d699ebfb3c5b0b805d87",
+      "bytes": 4392349,
+      "creator": null,
+      "source_status": "Wallhaven source identified; original creator unresolved",
+      "source_urls": [
+        "https://wallhaven.cc/w/gw5qq7"
+      ],
+      "metadata": {
+        "exif": {
+          "ResolutionUnit": "2",
+          "Make": "SONY",
+          "Model": "ILCE-6300",
+          "Software": "Adobe Photoshop Lightroom Classic 15.0 (Windows)",
+          "DateTime": "2025:12:29 00:31:39",
+          "XResolution": "240.0",
+          "YResolution": "240.0",
+          "ExifIFD": {
+            "ExifVersion": "b'0231'",
+            "ShutterSpeedValue": "6.321928",
+            "ApertureValue": "4.0",
+            "DateTimeOriginal": "2016:04:01 01:06:35",
+            "DateTimeDigitized": "2016:04:01 01:06:35",
+            "BrightnessValue": "-4.00625",
+            "ExposureBiasValue": "0.0",
+            "MaxApertureValue": "2.96875",
+            "MeteringMode": "5",
+            "LightSource": "0",
+            "Flash": "16",
+            "FocalLength": "16.0",
+            "ColorSpace": "1",
+            "DigitalZoomRatio": "1.0",
+            "FocalPlaneXResolution": "2553.1914978027344",
+            "FocalPlaneYResolution": "2553.1914978027344",
+            "OffsetTime": "+00:00",
+            "FocalPlaneResolutionUnit": "3",
+            "Saturation": "0",
+            "Sharpness": "0",
+            "FileSource": "b'\\x03'",
+            "ExposureTime": "0.0125",
+            "FNumber": "4.0",
+            "SceneType": "b'\\x01'",
+            "ExposureProgram": "1",
+            "CustomRendered": "0",
+            "ISOSpeedRatings": "1250",
+            "ExposureMode": "1",
+            "SensitivityType": "2",
+            "WhiteBalance": "0",
+            "RecommendedExposureIndex": "1250",
+            "LensSpecification": "(16.0, 16.0, 2.8, 2.8)",
+            "LensModel": "E 16mm F2.8",
+            "FocalLengthIn35mmFilm": "24",
+            "SceneCaptureType": "0",
+            "Contrast": "0"
+          }
+        },
+        "xmp": null,
+        "icc_profile_sha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e"
+      },
+      "notes": [],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-gw5qq7.jpg",
+        "sha256": "747bb217c31bb0ce60a4f281e9c75759d48e2c205d14108877c4f80613924441",
+        "metadata": {
+          "exif": {
+            "ResolutionUnit": "2",
+            "Make": "SONY",
+            "Model": "ILCE-6300",
+            "Software": "Adobe Photoshop Lightroom Classic 15.0 (Windows)",
+            "DateTime": "2025:12:29 00:31:39",
+            "XResolution": "240.0",
+            "YResolution": "240.0",
+            "ExifIFD": {
+              "ExifVersion": "b'0231'",
+              "ShutterSpeedValue": "6.321928",
+              "ApertureValue": "4.0",
+              "DateTimeOriginal": "2016:04:01 01:06:35",
+              "DateTimeDigitized": "2016:04:01 01:06:35",
+              "BrightnessValue": "-4.00625",
+              "ExposureBiasValue": "0.0",
+              "MaxApertureValue": "2.96875",
+              "MeteringMode": "5",
+              "LightSource": "0",
+              "Flash": "16",
+              "FocalLength": "16.0",
+              "ColorSpace": "1",
+              "DigitalZoomRatio": "1.0",
+              "FocalPlaneXResolution": "2553.1914978027344",
+              "FocalPlaneYResolution": "2553.1914978027344",
+              "OffsetTime": "+00:00",
+              "FocalPlaneResolutionUnit": "3",
+              "Saturation": "0",
+              "Sharpness": "0",
+              "FileSource": "b'\\x03'",
+              "ExposureTime": "0.0125",
+              "FNumber": "4.0",
+              "SceneType": "b'\\x01'",
+              "ExposureProgram": "1",
+              "CustomRendered": "0",
+              "ISOSpeedRatings": "1250",
+              "ExposureMode": "1",
+              "SensitivityType": "2",
+              "WhiteBalance": "0",
+              "RecommendedExposureIndex": "1250",
+              "LensSpecification": "(16.0, 16.0, 2.8, 2.8)",
+              "LensModel": "E 16mm F2.8",
+              "FocalLengthIn35mmFilm": "24",
+              "SceneCaptureType": "0",
+              "Contrast": "0"
+            }
+          },
+          "xmp": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        \">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n  <rdf:Description rdf:about=\"\"\n    xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n    xmlns:aux=\"http://ns.adobe.com/exif/1.0/aux/\"\n    xmlns:exifEX=\"http://cipa.jp/exif/1.0/\"\n    xmlns:photoshop=\"http://ns.adobe.com/photoshop/1.0/\"\n    xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\"\n    xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\"\n    xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\"\n    xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n    xmlns:xmpDM=\"http://ns.adobe.com/xmp/1.0/DynamicMedia/\"\n    xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\"\n   xmp:CreatorTool=\"Adobe Photoshop Lightroom Classic 15.0 (Windows)\"\n   xmp:ModifyDate=\"2025-12-29T00:31:39Z\"\n   xmp:CreateDate=\"2016-04-01T01:06:35\"\n   xmp:Rating=\"3\"\n   xmp:MetadataDate=\"2025-12-29T00:31:39Z\"\n   aux:LensInfo=\"160/10 160/10 28/10 28/10\"\n   aux:Lens=\"E 16mm F2.8\"\n   aux:LensDistortInfo=\"1066992721/1073741824 -55019990/1073741824 67626057/1073741824 -5860077/1073741824\"\n   aux:LateralChromaticAberrationCorrectionAlreadyApplied=\"True\"\n   exifEX:LensModel=\"E 16mm F2.8\"\n   photoshop:DateCreated=\"2016-04-01T01:06:35\"\n   xmpMM:DocumentID=\"xmp.did:53e3c8f8-c348-3342-a9ad-7b78b1902cc4\"\n   xmpMM:PreservedFileName=\"DSC01187.ARW\"\n   xmpMM:OriginalDocumentID=\"B3D2A640CA2343B992C64E3574D96939\"\n   xmpMM:InstanceID=\"xmp.iid:53e3c8f8-c348-3342-a9ad-7b78b1902cc4\"\n   dc:format=\"image/jpeg\"\n   xmpDM:pick=\"0\"\n   crs:RawFileName=\"DSC01187.ARW\"\n   crs:Version=\"18.0\"\n   crs:ProcessVersion=\"15.4\"\n   crs:WhiteBalance=\"As Shot\"\n   crs:Temperature=\"4100\"\n   crs:Tint=\"+32\"\n   crs:Exposure2012=\"0.00\"\n   crs:Contrast2012=\"0\"\n   crs:Highlights2012=\"0\"\n   crs:Shadows2012=\"0\"\n   crs:Whites2012=\"0\"\n   crs:Blacks2012=\"0\"\n   crs:Texture=\"0\"\n   crs:Clarity2012=\"0\"\n   crs:Dehaze=\"0\"\n   crs:Vibrance=\"0\"\n   crs:Saturation=\"0\"\n   crs:ParametricShadows=\"+100\"\n   crs:ParametricDarks=\"0\"\n   crs:ParametricLights=\"0\"\n   crs:ParametricHighlights=\"0\"\n   crs:ParametricShadowSplit=\"25\"\n   crs:ParametricMidtoneSplit=\"50\"\n   crs:ParametricHighlightSplit=\"75\"\n   crs:Sharpness=\"40\"\n   crs:SharpenRadius=\"+1.0\"\n   crs:SharpenDetail=\"25\"\n   crs:SharpenEdgeMasking=\"0\"\n   crs:LuminanceSmoothing=\"0\"\n   crs:ColorNoiseReduction=\"25\"\n   crs:ColorNoiseReductionDetail=\"50\"\n   crs:ColorNoiseReductionSmoothness=\"50\"\n   crs:HueAdjustmentRed=\"0\"\n   crs:HueAdjustmentOrange=\"0\"\n   crs:HueAdjustmentYellow=\"0\"\n   crs:HueAdjustmentGreen=\"0\"\n   crs:HueAdjustmentAqua=\"0\"\n   crs:HueAdjustmentBlue=\"0\"\n   crs:HueAdjustmentPurple=\"0\"\n   crs:HueAdjustmentMagenta=\"0\"\n   crs:SaturationAdjustmentRed=\"0\"\n   crs:SaturationAdjustmentOrange=\"0\"\n   crs:SaturationAdjustmentYellow=\"0\"\n   crs:SaturationAdjustmentGreen=\"0\"\n   crs:SaturationAdjustmentAqua=\"0\"\n   crs:SaturationAdjustmentBlue=\"0\"\n   crs:SaturationAdjustmentPurple=\"0\"\n   crs:SaturationAdjustmentMagenta=\"0\"\n   crs:LuminanceAdjustmentRed=\"0\"\n   crs:LuminanceAdjustmentOrange=\"0\"\n   crs:LuminanceAdjustmentYellow=\"0\"\n   crs:LuminanceAdjustmentGreen=\"0\"\n   crs:LuminanceAdjustmentAqua=\"0\"\n   crs:LuminanceAdjustmentBlue=\"0\"\n   crs:LuminanceAdjustmentPurple=\"0\"\n   crs:LuminanceAdjustmentMagenta=\"0\"\n   crs:SplitToningShadowHue=\"0\"\n   crs:SplitToningShadowSaturation=\"0\"\n   crs:SplitToningHighlightHue=\"0\"\n   crs:SplitToningHighlightSaturation=\"0\"\n   crs:SplitToningBalance=\"0\"\n   crs:ColorGradeMidtoneHue=\"0\"\n   crs:ColorGradeMidtoneSat=\"0\"\n   crs:ColorGradeShadowLum=\"0\"\n   crs:ColorGradeMidtoneLum=\"0\"\n   crs:ColorGradeHighlightLum=\"0\"\n   crs:ColorGradeBlending=\"50\"\n   crs:ColorGradeGlobalHue=\"0\"\n   crs:ColorGradeGlobalSat=\"0\"\n   crs:ColorGradeGlobalLum=\"0\"\n   crs:AutoLateralCA=\"0\"\n   crs:LensProfileEnable=\"0\"\n   crs:LensManualDistortionAmount=\"0\"\n   crs:VignetteAmount=\"0\"\n   crs:DefringePurpleAmount=\"0\"\n   crs:DefringePurpleHueLo=\"30\"\n   crs:DefringePurpleHueHi=\"70\"\n   crs:DefringeGreenAmount=\"0\"\n   crs:DefringeGreenHueLo=\"40\"\n   crs:DefringeGreenHueHi=\"60\"\n   crs:PerspectiveUpright=\"0\"\n   crs:PerspectiveVertical=\"0\"\n   crs:PerspectiveHorizontal=\"0\"\n   crs:PerspectiveRotate=\"0.0\"\n   crs:PerspectiveAspect=\"0\"\n   crs:PerspectiveScale=\"100\"\n   crs:PerspectiveX=\"0.00\"\n   crs:PerspectiveY=\"0.00\"\n   crs:GrainAmount=\"0\"\n   crs:PostCropVignetteAmount=\"0\"\n   crs:ShadowTint=\"0\"\n   crs:RedHue=\"0\"\n   crs:RedSaturation=\"0\"\n   crs:GreenHue=\"0\"\n   crs:GreenSaturation=\"0\"\n   crs:BlueHue=\"0\"\n   crs:BlueSaturation=\"0\"\n   crs:HDREditMode=\"0\"\n   crs:CurveRefineSaturation=\"100\"\n   crs:OverrideLookVignette=\"False\"\n   crs:ToneCurveName2012=\"Custom\"\n   crs:CameraProfile=\"Adobe Standard\"\n   crs:CameraProfileDigest=\"5E9070044D37941CF82A560C245218DC\"\n   crs:HasSettings=\"True\"\n   crs:CropTop=\"0\"\n   crs:CropLeft=\"0\"\n   crs:CropBottom=\"1\"\n   crs:CropRight=\"1\"\n   crs:CropAngle=\"0\"\n   crs:CropConstrainToWarp=\"0\"\n   crs:CropConstrainToUnitSquare=\"1\"\n   crs:HasCrop=\"False\"\n   crs:AlreadyApplied=\"True\">\n   <xmpMM:History>\n    <rdf:Seq>\n     <rdf:li\n      stEvt:action=\"derived\"\n      stEvt:parameters=\"converted from image/x-sony-arw to image/jpeg, saved to new location\"/>\n     <rdf:li\n      stEvt:action=\"saved\"\n      stEvt:instanceID=\"xmp.iid:53e3c8f8-c348-3342-a9ad-7b78b1902cc4\"\n      stEvt:when=\"2025-12-29T00:31:39Z\"\n      stEvt:softwareAgent=\"Adobe Photoshop Lightroom Classic 15.0 (Windows)\"\n      stEvt:changed=\"/\"/>\n    </rdf:Seq>\n   </xmpMM:History>\n   <xmpMM:DerivedFrom\n    stRef:documentID=\"B3D2A640CA2343B992C64E3574D96939\"\n    stRef:originalDocumentID=\"B3D2A640CA2343B992C64E3574D96939\"/>\n   <crs:ToneCurvePV2012>\n    <rdf:Seq>\n     <rdf:li>0, 17</rdf:li>\n     <rdf:li>255, 255</rdf:li>\n    </rdf:Seq>\n   </crs:ToneCurvePV2012>\n   <crs:ToneCurvePV2012Red>\n    <rdf:Seq>\n     <rdf:li>0, 0</rdf:li>\n     <rdf:li>163, 148</rdf:li>\n     <rdf:li>255, 255</rdf:li>\n    </rdf:Seq>\n   </crs:ToneCurvePV2012Red>\n   <crs:ToneCurvePV2012Green>\n    <rdf:Seq>\n     <rdf:li>0, 0</rdf:li>\n     <rdf:li>255, 255</rdf:li>\n    </rdf:Seq>\n   </crs:ToneCurvePV2012Green>\n   <crs:ToneCurvePV2012Blue>\n    <rdf:Seq>\n     <rdf:li>0, 0</rdf:li>\n     <rdf:li>255, 255</rdf:li>\n    </rdf:Seq>\n   </crs:ToneCurvePV2012Blue>\n   <crs:PointColors>\n    <rdf:Seq>\n     <rdf:li>-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000</rdf:li>\n    </rdf:Seq>\n   </crs:PointColors>\n   <crs:ColorVariance>\n    <rdf:Seq>\n     <rdf:li>-50.000000</rdf:li>\n    </rdf:Seq>\n   </crs:ColorVariance>\n   <crs:Look>\n    <rdf:Description\n     crs:Name=\"Adobe Color\"\n     crs:Amount=\"1\"\n     crs:UUID=\"B952C231111CD8E0ECCF14B86BAA7077\"\n     crs:SupportsAmount=\"false\"\n     crs:SupportsMonochrome=\"false\"\n     crs:SupportsOutputReferred=\"false\"\n     crs:Copyright=\"© 2018 Adobe Systems, Inc.\">\n    <crs:Group>\n     <rdf:Alt>\n      <rdf:li xml:lang=\"x-default\">Profiles</rdf:li>\n     </rdf:Alt>\n    </crs:Group>\n    <crs:Parameters>\n     <rdf:Description\n      crs:Version=\"18.0\"\n      crs:ProcessVersion=\"15.4\"\n      crs:ConvertToGrayscale=\"False\"\n      crs:CameraProfile=\"Adobe Standard\"\n      crs:LookTable=\"E1095149FDB39D7A057BAB208837E2E1\">\n     <crs:ToneCurvePV2012>\n      <rdf:Seq>\n       <rdf:li>0, 0</rdf:li>\n       <rdf:li>22, 16</rdf:li>\n       <rdf:li>40, 35</rdf:li>\n       <rdf:li>127, 127</rdf:li>\n       <rdf:li>224, 230</rdf:li>\n       <rdf:li>240, 246</rdf:li>\n       <rdf:li>255, 255</rdf:li>\n      </rdf:Seq>\n     </crs:ToneCurvePV2012>\n     <crs:ToneCurvePV2012Red>\n      <rdf:Seq>\n       <rdf:li>0, 0</rdf:li>\n       <rdf:li>255, 255</rdf:li>\n      </rdf:Seq>\n     </crs:ToneCurvePV2012Red>\n     <crs:ToneCurvePV2012Green>\n      <rdf:Seq>\n       <rdf:li>0, 0</rdf:li>\n       <rdf:li>255, 255</rdf:li>\n      </rdf:Seq>\n     </crs:ToneCurvePV2012Green>\n     <crs:ToneCurvePV2012Blue>\n      <rdf:Seq>\n       <rdf:li>0, 0</rdf:li>\n       <rdf:li>255, 255</rdf:li>\n      </rdf:Seq>\n     </crs:ToneCurvePV2012Blue>\n     <crs:PointColors>\n      <rdf:Seq>\n       <rdf:li>-1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000, -1.000000</rdf:li>\n      </rdf:Seq>\n     </crs:PointColors>\n     <crs:ColorVariance>\n      <rdf:Seq>\n       <rdf:li>-50.000000</rdf:li>\n      </rdf:Seq>\n     </crs:ColorVariance>\n     </rdf:Description>\n    </crs:Parameters>\n    </rdf:Description>\n   </crs:Look>\n  </rdf:Description>\n </rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                       \n<?xpacket end=\"w\"?>",
+          "icc_profile_sha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e"
+        }
+      },
+      "wallhaven": {
+        "id": "gw5qq7",
+        "page_url": "https://wallhaven.cc/w/gw5qq7",
+        "api_url": "https://wallhaven.cc/api/v1/w/gw5qq7",
+        "uploader": "kevezhard",
+        "reported_source": null,
+        "resolution": "6000x4000",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2026-01-08 15:48:43",
+        "image_url": "https://w.wallhaven.cc/full/gw/wallhaven-gw5qq7.jpg",
+        "tags": [
+          {
+            "id": 338,
+            "name": "night",
+            "alias": "night time, nighttime, nighty",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-02-11 19:27:38"
+          },
+          {
+            "id": 17,
+            "name": "city",
+            "alias": "anime city, beautiful city, cidades, citi, cities",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-02-02 12:45:59"
+          },
+          {
+            "id": 774,
+            "name": "street",
+            "alias": "alley, alleys, street photography, streets",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-03-12 07:54:17"
+          },
+          {
+            "id": 145,
+            "name": "Christmas",
+            "alias": "navidad, Noel, Xmas",
+            "category_id": 59,
+            "category": "Holidays",
+            "purity": "sfw",
+            "created_at": "2014-02-09 00:38:34"
+          },
+          {
+            "id": 31540,
+            "name": "low light",
+            "alias": "dimlights, dim lights, Lowlight",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2015-07-18 06:08:19"
+          },
+          {
+            "id": 8871,
+            "name": "street light",
+            "alias": "lamppost, lamp posts, lamps, lights, street lamp, streetlamp, street lamps, streetlamps, streetlight, street lights, streetlights",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2014-09-29 01:13:16"
+          },
+          {
+            "id": 109,
+            "name": "photography",
+            "alias": "photo, photograph, photographs",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2014-02-05 00:07:55"
+          },
+          {
+            "id": 23047,
+            "name": "outdoors",
+            "alias": "",
+            "category_id": 46,
+            "category": "Other",
+            "purity": "sfw",
+            "created_at": "2015-02-11 23:42:40"
+          },
+          {
+            "id": 19906,
+            "name": "sidewalks",
+            "alias": "sidewalk, side walk",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-12-29 10:27:37"
+          },
+          {
+            "id": 38096,
+            "name": "railing",
+            "alias": "railings",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2015-12-04 01:17:25"
+          },
+          {
+            "id": 369,
+            "name": "dark",
+            "alias": "",
+            "category_id": 2,
+            "category": "Art & Design",
+            "purity": "sfw",
+            "created_at": "2014-02-12 17:36:25"
+          }
+        ]
+      },
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/10-deserted-night-road.jpg"
+    },
+    {
+      "filename": "11-midnight-towers.jpg",
+      "original_filename": "wallhaven-og1qzl.jpg",
+      "historical_filenames": [
+        "wallhaven-og1qzl.jpg"
+      ],
+      "dimensions": [
+        4533,
+        3022
+      ],
+      "sha256": "53a99aec77913956b7ab49dd58f1e9276320b8a88907ae0dc3ca1aa38c7f563a",
+      "bytes": 1933802,
+      "creator": null,
+      "source_status": "Wallhaven source identified; original creator unresolved",
+      "source_urls": [
+        "https://wallhaven.cc/w/og1qzl"
+      ],
+      "metadata": {
+        "exif": {
+          "ResolutionUnit": "2",
+          "Make": "FUJIFILM",
+          "Model": "X-T10",
+          "Software": "Capture One 20 Windows",
+          "Copyright": "    ",
+          "XResolution": "300.0",
+          "YResolution": "300.0",
+          "ExifIFD": {
+            "ExifVersion": "b'0230'",
+            "ShutterSpeedValue": "-0.584963",
+            "ApertureValue": "3.695994",
+            "DateTimeOriginal": "2020:07:26 01:26:27",
+            "DateTimeDigitized": "2020:07:26 01:26:27",
+            "BrightnessValue": "-6.41",
+            "ExposureBiasValue": "0.0",
+            "MaxApertureValue": "3.0",
+            "MeteringMode": "3",
+            "LightSource": "0",
+            "Flash": "16",
+            "FocalLength": "28.9",
+            "ExifImageWidth": "4533",
+            "FocalLengthIn35mmFilm": "43",
+            "FocalPlaneXResolution": "820.0",
+            "FocalPlaneYResolution": "820.0",
+            "ExifImageHeight": "3022",
+            "FocalPlaneResolutionUnit": "3",
+            "Sharpness": "0",
+            "SubjectDistanceRange": "0",
+            "SensingMethod": "2",
+            "FileSource": "b'\\x03'",
+            "ExposureTime": "1.5",
+            "FNumber": "3.6",
+            "SceneType": "b'\\x01'",
+            "ExposureProgram": "1",
+            "CustomRendered": "0",
+            "ISOSpeedRatings": "800",
+            "ExposureMode": "1",
+            "SensitivityType": "1",
+            "WhiteBalance": "0",
+            "LensSpecification": "(28.9, 28.9, 2.8284271284271285, 2.8284271284271285)",
+            "LensMake": "FUJIFILM",
+            "LensModel": "Fujifilm Fujinon XF18-55mmF2.8-4 R LM OIS",
+            "LensSerialNumber": "7dA32728",
+            "SceneCaptureType": "0"
+          }
+        },
+        "xmp": null,
+        "icc_profile_sha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e"
+      },
+      "notes": [],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-og1qzl.jpg",
+        "sha256": "e4f07b1bee436e73a5bd1dbc75ad83d616f84ebaa73f47910082e106b825b324",
+        "metadata": {
+          "exif": {
+            "ResolutionUnit": "2",
+            "Make": "FUJIFILM",
+            "Model": "X-T10",
+            "Software": "Capture One 20 Windows",
+            "Copyright": "    ",
+            "XResolution": "300.0",
+            "YResolution": "300.0",
+            "ExifIFD": {
+              "ExifVersion": "b'0230'",
+              "ShutterSpeedValue": "-0.584963",
+              "ApertureValue": "3.695994",
+              "DateTimeOriginal": "2020:07:26 01:26:27",
+              "DateTimeDigitized": "2020:07:26 01:26:27",
+              "BrightnessValue": "-6.41",
+              "ExposureBiasValue": "0.0",
+              "MaxApertureValue": "3.0",
+              "MeteringMode": "3",
+              "LightSource": "0",
+              "Flash": "16",
+              "FocalLength": "28.9",
+              "ExifImageWidth": "4533",
+              "FocalLengthIn35mmFilm": "43",
+              "FocalPlaneXResolution": "820.0",
+              "FocalPlaneYResolution": "820.0",
+              "ExifImageHeight": "3022",
+              "FocalPlaneResolutionUnit": "3",
+              "Sharpness": "0",
+              "SubjectDistanceRange": "0",
+              "SensingMethod": "2",
+              "FileSource": "b'\\x03'",
+              "ExposureTime": "1.5",
+              "FNumber": "3.6",
+              "SceneType": "b'\\x01'",
+              "ExposureProgram": "1",
+              "CustomRendered": "0",
+              "ISOSpeedRatings": "800",
+              "ExposureMode": "1",
+              "SensitivityType": "1",
+              "WhiteBalance": "0",
+              "LensSpecification": "(28.9, 28.9, 2.8284271284271285, 2.8284271284271285)",
+              "LensMake": "FUJIFILM",
+              "LensModel": "Fujifilm Fujinon XF18-55mmF2.8-4 R LM OIS",
+              "LensSerialNumber": "7dA32728",
+              "SceneCaptureType": "0"
+            }
+          },
+          "xmp": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"XMP Core 5.5.0\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n  <rdf:Description rdf:about=\"\"\n    xmlns:tiff=\"http://ns.adobe.com/tiff/1.0/\"\n    xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n    xmlns:aux=\"http://ns.adobe.com/exif/1.0/aux/\"\n    xmlns:photoshop=\"http://ns.adobe.com/photoshop/1.0/\"\n    xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n   tiff:Make=\"FUJIFILM\"\n   tiff:Model=\"X-T10\"\n   xmp:CreateDate=\"2020-07-26T01:26:27\"\n   xmp:Rating=\"3\"\n   xmp:CreatorTool=\"Capture One 20 Windows\"\n   aux:LensInfo=\"2890/100 2890/100 19601/6930 19601/6930\"\n   aux:Lens=\"Fujifilm Fujinon XF18-55mmF2.8-4 R LM OIS\"\n   aux:LensSerialNumber=\"7dA32728\"\n   aux:FlashCompensation=\"100/100\"\n   photoshop:DateCreated=\"2020-07-26T01:26:27\"\n   photoshop:LegacyIPTCDigest=\"B937B05A3C14164A0C19B042593814B6\">\n   <dc:rights>\n    <rdf:Alt>\n     <rdf:li xml:lang=\"x-default\">    </rdf:li>\n    </rdf:Alt>\n   </dc:rights>\n  </rdf:Description>\n </rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                       \n<?xpacket end=\"w\"?>",
+          "icc_profile_sha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e"
+        }
+      },
+      "wallhaven": {
+        "id": "og1qzl",
+        "page_url": "https://wallhaven.cc/w/og1qzl",
+        "api_url": "https://wallhaven.cc/api/v1/w/og1qzl",
+        "uploader": "Jingujie",
+        "reported_source": null,
+        "resolution": "4533x3022",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2026-03-13 17:16:27",
+        "image_url": "https://w.wallhaven.cc/full/og/wallhaven-og1qzl.jpg",
+        "tags": [
+          {
+            "id": 5059,
+            "name": "Germany",
+            "alias": "",
+            "category_id": 44,
+            "category": "Countries",
+            "purity": "sfw",
+            "created_at": "2014-09-12 17:04:57"
+          },
+          {
+            "id": 176753,
+            "name": "Mannheim",
+            "alias": "",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2026-03-13 17:13:27"
+          },
+          {
+            "id": 338,
+            "name": "night",
+            "alias": "night time, nighttime, nighty",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-02-11 19:27:38"
+          },
+          {
+            "id": 17,
+            "name": "city",
+            "alias": "anime city, beautiful city, cidades, citi, cities",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-02-02 12:45:59"
+          },
+          {
+            "id": 25342,
+            "name": "concrete",
+            "alias": "",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2015-03-13 23:20:42"
+          },
+          {
+            "id": 7134,
+            "name": "tower",
+            "alias": "towers",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-09-22 18:01:57"
+          },
+          {
+            "id": 109,
+            "name": "photography",
+            "alias": "photo, photograph, photographs",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2014-02-05 00:07:55"
+          },
+          {
+            "id": 33462,
+            "name": "city lights",
+            "alias": "citylights, Earth’s city lights, The city is filled with lights",
+            "category_id": 46,
+            "category": "Other",
+            "purity": "sfw",
+            "created_at": "2015-08-21 11:13:21"
+          },
+          {
+            "id": 115,
+            "name": "trees",
+            "alias": "arbre, arbres, big trees, Tree, tree, tree tunnel",
+            "category_id": 41,
+            "category": "Landscapes",
+            "purity": "sfw",
+            "created_at": "2014-02-05 00:12:18"
+          },
+          {
+            "id": 2729,
+            "name": "sky",
+            "alias": "anime sky, skies, skyscapes, The Sky",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-06-20 16:20:38"
+          },
+          {
+            "id": 1362,
+            "name": "building",
+            "alias": "Buildings, buildings, buliding",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-04-11 15:47:58"
+          },
+          {
+            "id": 31540,
+            "name": "low light",
+            "alias": "dimlights, dim lights, Lowlight",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2015-07-18 06:08:19"
+          }
+        ]
+      },
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/11-midnight-towers.jpg"
+    },
+    {
+      "filename": "12-crimson-railway.jpg",
+      "original_filename": "wallhaven-rqqxx1.jpg",
+      "historical_filenames": [
+        "wallhaven-rqqxx1.jpg"
+      ],
+      "dimensions": [
+        2048,
+        1365
+      ],
+      "sha256": "15933896f14e3a6e4125c6cc41eb931bb3019390ca2bfcc46c80642cb17f02e6",
+      "bytes": 438902,
+      "creator": {
+        "name": "Mina Rhodes",
+        "role": "photographer attribution reported by Wallhaven",
+        "confidence": "secondary-source attribution",
+        "source_url": "https://minarhodes.com/photo-1",
+        "evidence": "Wallhaven photographer tag and source URL; linked photo page returned HTTP 404; homepage identifies Mina Rhodes as filmmaker and photographer"
+      },
+      "source_status": "secondary-source attribution",
+      "source_urls": [
+        "https://wallhaven.cc/w/rqqxx1",
+        "https://minarhodes.com/photo-1"
+      ],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-rqqxx1.jpg",
+        "sha256": "15933896f14e3a6e4125c6cc41eb931bb3019390ca2bfcc46c80642cb17f02e6",
+        "metadata": {
+          "exif": {},
+          "xmp": null,
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": {
+        "id": "rqqxx1",
+        "page_url": "https://wallhaven.cc/w/rqqxx1",
+        "api_url": "https://wallhaven.cc/api/v1/w/rqqxx1",
+        "uploader": "mxdp1",
+        "reported_source": "https://minarhodes.com/photo-1",
+        "resolution": "2048x1365",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2025-12-04 16:13:15",
+        "image_url": "https://w.wallhaven.cc/full/rq/wallhaven-rqqxx1.jpg",
+        "tags": [
+          {
+            "id": 23146,
+            "name": "rail yard",
+            "alias": "railroad yard, railroad yards, railway yard, railway yards, rail yards, train yard, train yards",
+            "category_id": 57,
+            "category": "Trains",
+            "purity": "sfw",
+            "created_at": "2015-02-13 00:50:45"
+          },
+          {
+            "id": 2054,
+            "name": "train",
+            "alias": "trains",
+            "category_id": 57,
+            "category": "Trains",
+            "purity": "sfw",
+            "created_at": "2014-05-10 19:05:48"
+          },
+          {
+            "id": 338,
+            "name": "night",
+            "alias": "night time, nighttime, nighty",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-02-11 19:27:38"
+          },
+          {
+            "id": 31540,
+            "name": "low light",
+            "alias": "dimlights, dim lights, Lowlight",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2015-07-18 06:08:19"
+          },
+          {
+            "id": 3017,
+            "name": "power lines",
+            "alias": "power line, powerlines",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2014-07-07 00:00:26"
+          },
+          {
+            "id": 130913,
+            "name": "Amtrak",
+            "alias": "",
+            "category_id": 37,
+            "category": "Companies & Logos",
+            "purity": "sfw",
+            "created_at": "2022-03-23 07:16:40"
+          },
+          {
+            "id": 31424,
+            "name": "headlights",
+            "alias": "car lights, head lights, powerful light at the front",
+            "category_id": 54,
+            "category": "Cars & Motorcycles",
+            "purity": "sfw",
+            "created_at": "2015-07-15 11:24:29"
+          },
+          {
+            "id": 2729,
+            "name": "sky",
+            "alias": "anime sky, skies, skyscapes, The Sky",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-06-20 16:20:38"
+          },
+          {
+            "id": 2652,
+            "name": "cables",
+            "alias": "cable",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-06-15 03:47:49"
+          },
+          {
+            "id": 1259,
+            "name": "railway",
+            "alias": "rail, Railroad, railroad track, railway line, railway lines, railways, train-trails, train rails, train track, traintrack, train tracks, traintracks",
+            "category_id": 57,
+            "category": "Trains",
+            "purity": "sfw",
+            "created_at": "2014-04-04 15:34:38"
+          },
+          {
+            "id": 33462,
+            "name": "city lights",
+            "alias": "citylights, Earth’s city lights, The city is filled with lights",
+            "category_id": 46,
+            "category": "Other",
+            "purity": "sfw",
+            "created_at": "2015-08-21 11:13:21"
+          },
+          {
+            "id": 109,
+            "name": "photography",
+            "alias": "photo, photograph, photographs",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2014-02-05 00:07:55"
+          },
+          {
+            "id": 173478,
+            "name": "Mina Rhodes",
+            "alias": "rhodes mina",
+            "category_id": 66,
+            "category": "Photographers",
+            "purity": "sfw",
+            "created_at": "2025-12-05 10:19:23"
+          }
+        ]
+      },
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/12-crimson-railway.jpg"
+    },
+    {
+      "filename": "06-moonlit-throne.jpg",
+      "original_filename": "wallhaven-vqo1wp.jpg",
+      "historical_filenames": [
+        "wallhaven-vqo1wp.jpg",
+        "wallhaven-vqo1wp.png",
+        "13-moonlit-throne.jpg"
+      ],
+      "dimensions": [
+        4516,
+        2540
+      ],
+      "sha256": "13798a916ac40070ba7a6dad62668ee0879f6cb348fa00bbb24c650aede9bc83",
+      "bytes": 1178849,
+      "creator": null,
+      "source_status": "Wallhaven source identified; original creator unresolved",
+      "source_urls": [
+        "https://wallhaven.cc/w/vqo1wp"
+      ],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": "68988fb505c941c14dad68015944ae89504ef09a9a7f3bd1281b373d8d16d87f"
+      },
+      "notes": [
+        "V Rising (Stunlock Studios) throne artwork. The throne, architecture, drapery, and skull match Art Director Johan Wahlbäck's V Rising Key Art, with a female vampire and cyan magic.",
+        "Record Stunlock Studios (V Rising) and Johan Wahlbäck for the related base key art; the individual artist of this female variant remains unconfirmed.",
+        "Brainbug Design portfolio was checked; its seven displayed V Rising pieces did not match this image."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-vqo1wp.png",
+        "sha256": "3675abffa021bb4a6475013932cafebc165f32d236cc9099d674e5f0371343da",
+        "metadata": {
+          "exif": {
+            "ImageWidth": "4516",
+            "ImageLength": "2540",
+            "BitsPerSample": "(8, 8, 8)",
+            "ResolutionUnit": "2",
+            "Software": "GIMP 2.10.32",
+            "Orientation": "1",
+            "DateTime": "2023:04:29 14:02:49",
+            "XResolution": "72.0",
+            "YResolution": "72.0",
+            "ExifIFD": {
+              "ColorSpace": "1"
+            }
+          },
+          "xmp": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"XMP Core 4.4.0-Exiv2\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n  <rdf:Description rdf:about=\"\"\n    xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\"\n    xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\"\n    xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n    xmlns:GIMP=\"http://www.gimp.org/xmp/\"\n    xmlns:tiff=\"http://ns.adobe.com/tiff/1.0/\"\n    xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n   xmpMM:DocumentID=\"gimp:docid:gimp:14464912-0b91-4657-b778-be1a8702786d\"\n   xmpMM:InstanceID=\"xmp.iid:f24623a6-9c6e-4c46-abea-fd2837943863\"\n   xmpMM:OriginalDocumentID=\"xmp.did:28ec8e63-9361-4cdf-a1f1-e7468d738188\"\n   dc:Format=\"image/png\"\n   GIMP:API=\"2.0\"\n   GIMP:Platform=\"Windows\"\n   GIMP:TimeStamp=\"1682773371983887\"\n   GIMP:Version=\"2.10.32\"\n   tiff:Orientation=\"1\"\n   xmp:CreatorTool=\"GIMP 2.10\"\n   xmp:MetadataDate=\"2023:04:29T14:02:49+01:00\"\n   xmp:ModifyDate=\"2023:04:29T14:02:49+01:00\">\n   <xmpMM:History>\n    <rdf:Seq>\n     <rdf:li\n      stEvt:action=\"saved\"\n      stEvt:changed=\"/\"\n      stEvt:instanceID=\"xmp.iid:6f0a6e5c-903d-4dbc-b350-02cc52ffdec9\"\n      stEvt:softwareAgent=\"Gimp 2.10 (Windows)\"\n      stEvt:when=\"2023-04-29T14:02:51\"/>\n    </rdf:Seq>\n   </xmpMM:History>\n  </rdf:Description>\n </rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                           \n<?xpacket end=\"w\"?>",
+          "icc_profile_sha256": "68988fb505c941c14dad68015944ae89504ef09a9a7f3bd1281b373d8d16d87f"
+        }
+      },
+      "wallhaven": {
+        "id": "vqo1wp",
+        "page_url": "https://wallhaven.cc/w/vqo1wp",
+        "api_url": "https://wallhaven.cc/api/v1/w/vqo1wp",
+        "uploader": "Rensora",
+        "reported_source": null,
+        "resolution": "4516x2540",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2023-04-29 13:05:47",
+        "image_url": "https://w.wallhaven.cc/full/vq/wallhaven-vqo1wp.png",
+        "tags": [
+          {
+            "id": 132585,
+            "name": "V Rising",
+            "alias": "",
+            "category_id": 30,
+            "category": "Games",
+            "purity": "sfw",
+            "created_at": "2022-05-20 13:07:13"
+          },
+          {
+            "id": 1103,
+            "name": "gothic",
+            "alias": "goth",
+            "category_id": 2,
+            "category": "Art & Design",
+            "purity": "sfw",
+            "created_at": "2014-03-28 01:08:52"
+          },
+          {
+            "id": 132481,
+            "name": "vampiress",
+            "alias": "vampire girl",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2022-05-16 06:00:39"
+          },
+          {
+            "id": 17660,
+            "name": "throne",
+            "alias": "thrones",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-12-03 08:40:21"
+          },
+          {
+            "id": 1009,
+            "name": "skull",
+            "alias": "skulls",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-03-27 09:29:30"
+          },
+          {
+            "id": 1398,
+            "name": "blood",
+            "alias": "Bloods, bloodstain, bloodstains, bloody, sangre",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sketchy",
+            "created_at": "2014-04-13 00:25:20"
+          },
+          {
+            "id": 66340,
+            "name": "pointy ears",
+            "alias": "elf ears, elven ears, pointed ears",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2017-09-15 14:22:27"
+          },
+          {
+            "id": 4933,
+            "name": "sitting",
+            "alias": "",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-09-12 01:31:20"
+          },
+          {
+            "id": 11138,
+            "name": "looking at viewer",
+            "alias": "looking at the viewer, looking at the wiewer",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-10-09 09:20:14"
+          },
+          {
+            "id": 479,
+            "name": "digital art",
+            "alias": "Cgi, digital, Digital 2D, digital artwork, digital compositions, graphic, graphics, Motion Design",
+            "category_id": 25,
+            "category": "Digital",
+            "purity": "sfw",
+            "created_at": "2014-02-17 08:14:11"
+          }
+        ]
+      },
+      "related_base_art": {
+        "artist": "Johan Wahlback",
+        "title": "V Rising Key Art",
+        "url": "https://buckster.artstation.com/projects/B1BVZz",
+        "relationship": "visually matching base composition; not the same character artwork"
+      },
+      "distribution_status": "included",
+      "path": "backgrounds/06-moonlit-throne.jpg"
+    },
+    {
+      "filename": "14-odric-blood-cursed.jpg",
+      "original_filename": "wallhaven-vqw3xm.jpg",
+      "historical_filenames": [
+        "wallhaven-vqw3xm.jpg",
+        "wallhaven-vqw3xm.png"
+      ],
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "d35c3488e98eab0a8f5e718e00bd1017687f4dfa6b7060e90c9982b09d8d7344",
+      "bytes": 2064861,
+      "creator": {
+        "name": "Anna Pavleeva",
+        "role": "original artist",
+        "confidence": "credited card-art visual match",
+        "title": "Odric, Blood-Cursed (showcase), Innistrad: Crimson Vow #314",
+        "source_url": "https://scryfall.com/card/vow/314/odric-blood-cursed",
+        "evidence": "Scryfall card metadata credits Anna Pavleeva; showcase art crop visually matched; regular #243 artwork is different"
+      },
+      "source_status": "credited card-art visual match",
+      "source_urls": [
+        "https://wallhaven.cc/w/vqw3xm",
+        "https://scryfall.com/card/vow/314/odric-blood-cursed"
+      ],
+      "metadata": {
+        "exif": {},
+        "xmp": null,
+        "icc_profile_sha256": "3f6d674174f3804eb0dabdac90ae17486e898c5063a66f861c116ea033da8301"
+      },
+      "notes": [],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-vqw3xm.png",
+        "sha256": "27d6d2368071bfae8b4ee26857967731e67395f2d8a2c65f27903c9c57c348c8",
+        "metadata": {
+          "exif": {},
+          "xmp": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 9.1-c002 79.a1cd12f, 2024/11/11-19:08:46        \"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:photoshop=\"http://ns.adobe.com/photoshop/1.0/\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\" xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\" xmp:CreatorTool=\"Adobe Photoshop 26.3 (Windows)\" xmp:CreateDate=\"2025-02-06T17:35:07-05:00\" xmp:ModifyDate=\"2025-02-06T18:20:40-05:00\" xmp:MetadataDate=\"2025-02-06T18:20:40-05:00\" dc:format=\"image/png\" photoshop:ColorMode=\"3\" xmpMM:InstanceID=\"xmp.iid:c68126e2-5189-7545-bfe5-699a022a417b\" xmpMM:DocumentID=\"adobe:docid:photoshop:00a901fc-0d43-ac48-8310-485f50997461\" xmpMM:OriginalDocumentID=\"xmp.did:94366415-6643-d24f-ba83-201a6521b805\"> <xmpMM:History> <rdf:Seq> <rdf:li stEvt:action=\"created\" stEvt:instanceID=\"xmp.iid:94366415-6643-d24f-ba83-201a6521b805\" stEvt:when=\"2025-02-06T17:35:07-05:00\" stEvt:softwareAgent=\"Adobe Photoshop 26.3 (Windows)\"/> <rdf:li stEvt:action=\"saved\" stEvt:instanceID=\"xmp.iid:ba49609a-749c-3949-b252-df4b663eb0c3\" stEvt:when=\"2025-02-06T18:20:40-05:00\" stEvt:softwareAgent=\"Adobe Photoshop 26.3 (Windows)\" stEvt:changed=\"/\"/> <rdf:li stEvt:action=\"converted\" stEvt:parameters=\"from application/vnd.adobe.photoshop to image/png\"/> <rdf:li stEvt:action=\"derived\" stEvt:parameters=\"converted from application/vnd.adobe.photoshop to image/png\"/> <rdf:li stEvt:action=\"saved\" stEvt:instanceID=\"xmp.iid:c68126e2-5189-7545-bfe5-699a022a417b\" stEvt:when=\"2025-02-06T18:20:40-05:00\" stEvt:softwareAgent=\"Adobe Photoshop 26.3 (Windows)\" stEvt:changed=\"/\"/> </rdf:Seq> </xmpMM:History> <xmpMM:DerivedFrom stRef:instanceID=\"xmp.iid:ba49609a-749c-3949-b252-df4b663eb0c3\" stRef:documentID=\"xmp.did:94366415-6643-d24f-ba83-201a6521b805\" stRef:originalDocumentID=\"xmp.did:94366415-6643-d24f-ba83-201a6521b805\"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end=\"r\"?>",
+          "icc_profile_sha256": "3f6d674174f3804eb0dabdac90ae17486e898c5063a66f861c116ea033da8301"
+        }
+      },
+      "wallhaven": {
+        "id": "vqw3xm",
+        "page_url": "https://wallhaven.cc/w/vqw3xm",
+        "api_url": "https://wallhaven.cc/api/v1/w/vqw3xm",
+        "uploader": "mdfirl",
+        "reported_source": null,
+        "resolution": "3840x2160",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2025-02-06 23:21:49",
+        "image_url": "https://w.wallhaven.cc/full/vq/wallhaven-vqw3xm.png",
+        "tags": [
+          {
+            "id": 65348,
+            "name": "4K",
+            "alias": "4 K, 4 k, 4K pictures",
+            "category_id": 1,
+            "category": "Anime & Manga",
+            "purity": "sfw",
+            "created_at": "2017-08-23 21:06:57"
+          },
+          {
+            "id": 2963,
+            "name": "Magic: The Gathering",
+            "alias": "magic the gathering, MTG",
+            "category_id": 30,
+            "category": "Games",
+            "purity": "sfw",
+            "created_at": "2014-07-03 22:02:14"
+          },
+          {
+            "id": 162030,
+            "name": "Odric (MTG)",
+            "alias": "Odric (Magic the gathering)",
+            "category_id": 49,
+            "category": "Fictional Characters",
+            "purity": "sfw",
+            "created_at": "2025-02-06 23:21:39"
+          },
+          {
+            "id": 1229,
+            "name": "vampires",
+            "alias": "Vampire, vampire",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-04-02 23:57:50"
+          },
+          {
+            "id": 479,
+            "name": "digital art",
+            "alias": "Cgi, digital, Digital 2D, digital artwork, digital compositions, graphic, graphics, Motion Design",
+            "category_id": 25,
+            "category": "Digital",
+            "purity": "sfw",
+            "created_at": "2014-02-17 08:14:11"
+          },
+          {
+            "id": 166,
+            "name": "open mouth",
+            "alias": "mouth open",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-02-09 00:48:01"
+          },
+          {
+            "id": 936,
+            "name": "red eyes",
+            "alias": "red eye, red eyed",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-03-25 20:51:38"
+          },
+          {
+            "id": 20057,
+            "name": "glowing eyes",
+            "alias": "",
+            "category_id": 25,
+            "category": "Digital",
+            "purity": "sfw",
+            "created_at": "2014-12-31 03:23:56"
+          },
+          {
+            "id": 39494,
+            "name": "Trading Card Games",
+            "alias": "card games, TCG",
+            "category_id": 30,
+            "category": "Games",
+            "purity": "sfw",
+            "created_at": "2016-01-02 12:36:37"
+          },
+          {
+            "id": 27462,
+            "name": "fangs",
+            "alias": "Fang, fang",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2015-04-25 22:23:05"
+          },
+          {
+            "id": 11138,
+            "name": "looking at viewer",
+            "alias": "looking at the viewer, looking at the wiewer",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-10-09 09:20:14"
+          },
+          {
+            "id": 169,
+            "name": "long hair",
+            "alias": "longhair",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-02-09 00:49:34"
+          },
+          {
+            "id": 93,
+            "name": "sword",
+            "alias": "Swords",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-02-03 18:22:35"
+          },
+          {
+            "id": 152830,
+            "name": "men with swords",
+            "alias": "boys with swords",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2024-03-20 04:50:39"
+          },
+          {
+            "id": 8781,
+            "name": "glowing",
+            "alias": "digital glowing",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2014-09-28 21:49:02"
+          },
+          {
+            "id": 95933,
+            "name": "video game men",
+            "alias": "video game man",
+            "category_id": 49,
+            "category": "Fictional Characters",
+            "purity": "sfw",
+            "created_at": "2020-02-23 11:20:18"
+          },
+          {
+            "id": 92164,
+            "name": "one arm up",
+            "alias": "one hand up",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2019-11-19 16:19:42"
+          },
+          {
+            "id": 24377,
+            "name": "claws",
+            "alias": "claw",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2015-03-01 03:10:33"
+          },
+          {
+            "id": 114803,
+            "name": "two tone hair",
+            "alias": "bicolored hair, two color hair, two toned hair",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2021-02-24 18:22:27"
+          },
+          {
+            "id": 1398,
+            "name": "blood",
+            "alias": "Bloods, bloodstain, bloodstains, bloody, sangre",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sketchy",
+            "created_at": "2014-04-13 00:25:20"
+          },
+          {
+            "id": 63172,
+            "name": "beard",
+            "alias": "beards",
+            "category_id": 51,
+            "category": "Other Figures",
+            "purity": "sfw",
+            "created_at": "2017-06-30 04:35:28"
+          },
+          {
+            "id": 62674,
+            "name": "straps",
+            "alias": "",
+            "category_id": 35,
+            "category": "Clothing",
+            "purity": "sfw",
+            "created_at": "2017-06-15 20:45:53"
+          },
+          {
+            "id": 486,
+            "name": "face",
+            "alias": "faces, head, heads",
+            "category_id": 7,
+            "category": "People",
+            "purity": "sfw",
+            "created_at": "2014-02-18 02:15:11"
+          },
+          {
+            "id": 853,
+            "name": "fantasy art",
+            "alias": "fantasy, fantasy artwork, War Fantasy Art",
+            "category_id": 2,
+            "category": "Art & Design",
+            "purity": "sfw",
+            "created_at": "2014-03-24 02:47:35"
+          },
+          {
+            "id": 79551,
+            "name": "fantasy men",
+            "alias": "fantasy man",
+            "category_id": 49,
+            "category": "Fictional Characters",
+            "purity": "sfw",
+            "created_at": "2018-10-23 10:23:19"
+          }
+        ]
+      },
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/14-odric-blood-cursed.jpg"
+    },
+    {
+      "filename": "15-golden-boulevard.jpg",
+      "original_filename": "wallhaven-yqql67.jpg",
+      "historical_filenames": [
+        "wallhaven-yqql67.jpg"
+      ],
+      "dimensions": [
+        5120,
+        2880
+      ],
+      "sha256": "79b27fcea4d48e721a1d927851187701fb1e2af5bdbfd00d271bf071560b4e3c",
+      "bytes": 3017796,
+      "creator": null,
+      "source_status": "Wallhaven source identified; original creator unresolved",
+      "source_urls": [
+        "https://wallhaven.cc/w/yqql67"
+      ],
+      "metadata": {
+        "exif": {
+          "ImageWidth": "6144",
+          "ImageLength": "4098",
+          "BitsPerSample": "(8, 8, 8)",
+          "PhotometricInterpretation": "2",
+          "ResolutionUnit": "2",
+          "Orientation": "1",
+          "DateTime": "2025:12:04 09:18:32",
+          "SamplesPerPixel": "3",
+          "XResolution": "72.0",
+          "YResolution": "72.0",
+          "ExifIFD": {
+            "ExifVersion": "b'0231'",
+            "ColorSpace": "65535",
+            "ExifImageWidth": "5120",
+            "ExifImageHeight": "2880"
+          }
+        },
+        "xmp": null,
+        "icc_profile_sha256": null
+      },
+      "notes": [
+        "Wallhaven tags include both Prague and Rome; do not infer a verified location from these conflicting tags."
+      ],
+      "git_original": {
+        "commit": "6b2e5bdb946603fe32221e1cc00460eca5dd4e3c",
+        "path": "backgrounds/wallhaven-yqql67.jpg",
+        "sha256": "739eef5316cd77c9dd4e2a26203db8ca17bf0a84820deb71a683a1758e9395bc",
+        "metadata": {
+          "exif": {
+            "ImageWidth": "6144",
+            "ImageLength": "4098",
+            "BitsPerSample": "(8, 8, 8)",
+            "PhotometricInterpretation": "2",
+            "ResolutionUnit": "2",
+            "Orientation": "1",
+            "DateTime": "2025:12:04 09:18:32",
+            "SamplesPerPixel": "3",
+            "XResolution": "72.0",
+            "YResolution": "72.0",
+            "ExifIFD": {
+              "ExifVersion": "b'0231'",
+              "ColorSpace": "65535",
+              "ExifImageWidth": "5120",
+              "ExifImageHeight": "2880"
+            }
+          },
+          "xmp": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\r\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 6.0-c002 79.164460, 2020/05/12-16:04:17        \">\r\n\t<rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\r\n\t\t<rdf:Description rdf:about=\"\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:photoshop=\"http://ns.adobe.com/photoshop/1.0/\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmpMM:DocumentID=\"D02F80FEAC50D3DEB29CF9EA1E7AD73D\" xmpMM:InstanceID=\"xmp.iid:cca7c76e-f2ee-6844-9a1e-c1b3a904415b\" xmpMM:OriginalDocumentID=\"D02F80FEAC50D3DEB29CF9EA1E7AD73D\" dc:format=\"image/jpeg\" photoshop:ColorMode=\"3\" photoshop:ICCProfile=\"\" xmp:ModifyDate=\"2025-12-04T09:18:32-06:00\" xmp:MetadataDate=\"2025-12-04T09:18:32-06:00\">\r\n\t\t\t<xmpMM:History>\r\n\t\t\t\t<rdf:Seq>\r\n\t\t\t\t\t<rdf:li stEvt:action=\"saved\" stEvt:instanceID=\"xmp.iid:cca7c76e-f2ee-6844-9a1e-c1b3a904415b\" stEvt:when=\"2025-12-04T09:18:32-06:00\" stEvt:softwareAgent=\"Adobe Photoshop 21.2 (Windows)\" stEvt:changed=\"/\"/>\r\n\t\t\t\t</rdf:Seq>\r\n\t\t\t</xmpMM:History>\r\n\t\t</rdf:Description>\r\n\t</rdf:RDF>\r\n</x:xmpmeta>\r\n                                                                                                    \n                                                                                                    \n                                                      <?xpacket end='w'?>",
+          "icc_profile_sha256": null
+        }
+      },
+      "wallhaven": {
+        "id": "yqql67",
+        "page_url": "https://wallhaven.cc/w/yqql67",
+        "api_url": "https://wallhaven.cc/api/v1/w/yqql67",
+        "uploader": "mxdp1",
+        "reported_source": null,
+        "resolution": "5120x2880",
+        "category": "general",
+        "purity": "sfw",
+        "created_at": "2025-12-04 16:38:01",
+        "image_url": "https://w.wallhaven.cc/full/yq/wallhaven-yqql67.jpg",
+        "tags": [
+          {
+            "id": 7160,
+            "name": "Prague",
+            "alias": "",
+            "category_id": 43,
+            "category": "Cities",
+            "purity": "sfw",
+            "created_at": "2014-09-22 18:39:49"
+          },
+          {
+            "id": 2658,
+            "name": "Czech Republic",
+            "alias": "Czechia",
+            "category_id": 44,
+            "category": "Countries",
+            "purity": "sfw",
+            "created_at": "2014-06-15 14:26:33"
+          },
+          {
+            "id": 338,
+            "name": "night",
+            "alias": "night time, nighttime, nighty",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-02-11 19:27:38"
+          },
+          {
+            "id": 17,
+            "name": "city",
+            "alias": "anime city, beautiful city, cidades, citi, cities",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-02-02 12:45:59"
+          },
+          {
+            "id": 33462,
+            "name": "city lights",
+            "alias": "citylights, Earth’s city lights, The city is filled with lights",
+            "category_id": 46,
+            "category": "Other",
+            "purity": "sfw",
+            "created_at": "2015-08-21 11:13:21"
+          },
+          {
+            "id": 774,
+            "name": "street",
+            "alias": "alley, alleys, street photography, streets",
+            "category_id": 6,
+            "category": "Location",
+            "purity": "sfw",
+            "created_at": "2014-03-12 07:54:17"
+          },
+          {
+            "id": 1466,
+            "name": "long exposure",
+            "alias": "Night Exposure, time exposure",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2014-04-15 00:17:10"
+          },
+          {
+            "id": 24614,
+            "name": "light trails",
+            "alias": "light trail, trail lights",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2015-03-04 10:34:09"
+          },
+          {
+            "id": 8871,
+            "name": "street light",
+            "alias": "lamppost, lamp posts, lamps, lights, street lamp, streetlamp, street lamps, streetlamps, streetlight, street lights, streetlights",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2014-09-29 01:13:16"
+          },
+          {
+            "id": 989,
+            "name": "architecture",
+            "alias": "city composition, urban landscape",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-03-27 08:58:19"
+          },
+          {
+            "id": 117592,
+            "name": "sidelocks",
+            "alias": "side locks",
+            "category_id": 4,
+            "category": "Miscellaneous",
+            "purity": "sfw",
+            "created_at": "2021-04-28 07:13:09"
+          },
+          {
+            "id": 2729,
+            "name": "sky",
+            "alias": "anime sky, skies, skyscapes, The Sky",
+            "category_id": 5,
+            "category": "Nature",
+            "purity": "sfw",
+            "created_at": "2014-06-20 16:20:38"
+          },
+          {
+            "id": 109,
+            "name": "photography",
+            "alias": "photo, photograph, photographs",
+            "category_id": 26,
+            "category": "Photography",
+            "purity": "sfw",
+            "created_at": "2014-02-05 00:07:55"
+          },
+          {
+            "id": 1362,
+            "name": "building",
+            "alias": "Buildings, buildings, buliding",
+            "category_id": 24,
+            "category": "Architecture",
+            "purity": "sfw",
+            "created_at": "2014-04-11 15:47:58"
+          },
+          {
+            "id": 87179,
+            "name": "wide screen",
+            "alias": "宽屏壁纸",
+            "category_id": 39,
+            "category": "Technology",
+            "purity": "sfw",
+            "created_at": "2019-07-11 08:55:12"
+          },
+          {
+            "id": 4137,
+            "name": "Rome",
+            "alias": "",
+            "category_id": 43,
+            "category": "Cities",
+            "purity": "sfw",
+            "created_at": "2014-09-09 21:01:36"
+          }
+        ]
+      },
+      "distribution_status": "archived",
+      "path": ".wallpaper-archive/15-golden-boulevard.jpg"
+    },
+    {
+      "filename": "07-moonlit-aristocrat.jpg",
+      "original_filename": "Moonlit Aristocrat Over Art Deco City_LE_upscale_prime.jpg",
+      "historical_filenames": [
+        "Moonlit Aristocrat Over Art Deco City_LE_upscale_prime.jpg",
+        "16-moonlit-aristocrat.jpg"
+      ],
+      "dimensions": [
+        3837,
+        2160
+      ],
+      "sha256": "22e8066bc99ac5e52f1769bebba8356d617761b9f53ee719bc4a0134855dbcaa",
+      "bytes": 2807751,
+      "creator": {
+        "name": "OldJobobo",
+        "role": "original creator",
+        "confidence": "author-confirmed",
+        "evidence": "Confirmed by theme author OldJobobo as original artwork with custom Sakura Vampire selective color grade."
+      },
+      "source_status": "author-created",
+      "source_urls": [],
+      "metadata": {
+        "exif": {
+          "ResolutionUnit": "2",
+          "Orientation": "1",
+          "YCbCrPositioning": "1",
+          "XResolution": "300.0",
+          "YResolution": "300.0",
+          "ExifIFD": {
+            "ExifVersion": "b'0210'",
+            "ComponentsConfiguration": "b'\\x01\\x02\\x03\\x00'",
+            "FlashPixVersion": "b'0100'",
+            "ColorSpace": "65535",
+            "ExifImageWidth": "3837",
+            "ExifImageHeight": "2160"
+          }
+        },
+        "xmp": null,
+        "icc_profile_sha256": "2a92d4bae450b76d8b0aa42193df974d75f62738ecebf74f01c5e75b12a95796"
+      },
+      "notes": [
+        "Created by theme author OldJobobo (originally saved as Moonlit Aristocrat Over Art Deco City_LE_upscale_prime.jpg).",
+        "Distributed image is the approved second Sakura Vampire color grade. Untouched source is preserved locally under .wallpaper-archive/originals/16-moonlit-aristocrat.jpg."
+      ],
+      "git_original": null,
+      "wallhaven": null,
+      "distribution_status": "included",
+      "path": "backgrounds/07-moonlit-aristocrat.jpg",
+      "original_variant": {
+        "path": ".wallpaper-archive/originals/16-moonlit-aristocrat.jpg",
+        "sha256": "4bb4ecf03ebd0da44c40ebf69f1a0ffa1f821a94cf964821f69a92bc665a5c8d",
+        "bytes": 3163503,
+        "description": "Untouched original before approved selective recoloring; local-only archive."
+      },
+      "modification": {
+        "type": "selective color grade",
+        "revision": 2,
+        "source_sha256": "4bb4ecf03ebd0da44c40ebf69f1a0ffa1f821a94cf964821f69a92bc665a5c8d",
+        "method": "Linear-light luminance-aware tinting with soft hue and spatial masks; protected skin; plum sky and rose foreground; stronger muted-cyan tower and waterfront; reduced gold saturation and luminance. No generative fill, resizing, or compositional changes.",
+        "script_sha256": "ac4ff0ea1a9589c9605ebf6ff97caef9ae4ab456be38fb466062a79b51ed511f"
+      }
+    }
+  ],
+  "curation": {
+    "included_count": 7,
+    "archived_count": 9,
+    "reserve_filename": null,
+    "archive_directory": ".wallpaper-archive",
+    "archive_policy": "Git-ignored local copies, not release assets; original provenance remains public.",
+    "original_version_count": 1
+  }
+}

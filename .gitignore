@@ -1,0 +1,12 @@
+# Local capture state and verification checkouts are not theme assets.
+frameshot.toml
+.verification/
+.frameshot-capture.*/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+.DS_Store
+
+# Original wallpaper alternatives retained locally, not shipped.
+.wallpaper-archive/
